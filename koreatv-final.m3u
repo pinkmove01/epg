@@ -52,14 +52,8 @@
 
 
 
-
-
-
 #EXTINF:-1 tvg-id="814592.naver" tvg-logo="https://backup.760515.xyz/logo/SBS.png",SBS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
-
-
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 
 
 
@@ -5531,6 +5525,10 @@ http://123.140.197.22/stream/1/play.m3u8
 
 
 
+
+#EXTINF:-1 tvg-id="814592.naver" tvg-logo="https://backup.760515.xyz/logo/SBS.png",SBS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 
 
 
