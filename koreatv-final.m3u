@@ -108,8 +108,10 @@
 
 
 
+
 #EXTINF:-1 tvg-id="814592.naver" tvg-logo="https://backup.760515.xyz/logo/SBS.png",SBS
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+
 
 
 
@@ -332,9 +334,11 @@ https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV
 
 
 
+
 #EXTINF:-1 tvg-id="814582.naver" tvg-logo="https://backup.760515.xyz/logo/KBS2.png",KBS2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
+
 
 
 
@@ -544,9 +548,11 @@ https://2tv.gscdn.kbs.co.kr/2tv_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIj
 
 
 
+
 #EXTINF:-1 tvg-id="814574.naver" tvg-logo="https://backup.760515.xyz/logo/KBS1.png",KBS1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/KBS1-playlist.m3u8
+
 
 
 
@@ -771,9 +777,11 @@ http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="814588.naver" tvg-logo="https://iptv-epg.org/images/Xz-7yCscLbwHSthOwi2o9D6tZORZOy0ZhidiUGJvi0-vo1ZyRx7QbxZ2A3D11gbyjRgTErzxCscPq_ZRazVXK2S2tPrl5BZ2dmXW",MBC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/MBC-playlist.m3u8
+
 
 
 
@@ -992,6 +1000,7 @@ https://backup.760515.xyz/playlist/tvN-playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="TV조선.kr" tvg-logo="https://pjytv.760515.xyz/logo/TV CHOSUN.png",TV CHOSUN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://onaircdn.tvchosun.com/origin1/_definst_/tvchosun_s3/playlist.m3u8
@@ -1086,9 +1095,11 @@ https://onaircdn.tvchosun.com/origin1/_definst_/tvchosun_s3/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="TV조선.kr" tvg-logo="https://pjytv.760515.xyz/logo/TV CHOSUN.png",TV CHOSUN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://gslb-fastcdn.uplus.co.kr/tvchosun.stream/tsmux.noll_master.m3u8
+
 
 
 
@@ -1313,9 +1324,11 @@ https://backup.760515.xyz/playlist/TV%20CHOSUN-playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C01582.tving" tvg-logo="https://pjytv.760515.xyz/logo/JTBC.png",JTBC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://gslb-fastcdn.uplus.co.kr/jtbc.stream/tsmux.noll_master.m3u8
+
 
 
 
@@ -1540,6 +1553,7 @@ https://backup.760515.xyz/playlist/JTBC-playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C01583.tving" tvg-logo="https://pjytv.760515.xyz/logo/채널A.png",채널A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://gslb-fastcdn.uplus.co.kr/channelA_new.stream/tsmux.noll_master.m3u8
@@ -1653,9 +1667,11 @@ https://gslb-fastcdn.uplus.co.kr/channelA_new.stream/tsmux.noll_master.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C01583.tving" tvg-logo="https://pjytv.760515.xyz/logo/채널A.png",채널A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A-playlist.m3u8
+
 
 
 
@@ -1882,9 +1898,11 @@ https://backup.760515.xyz/playlist/JTBC2-playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C22041.tving" tvg-logo="https://pjytv.760515.xyz/logo/JTBC4.png",JTBC4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/JTBC4-playlist.m3u8
+
 
 
 
@@ -2110,9 +2128,11 @@ http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C00585.tving" tvg-logo="https://pjytv.760515.xyz/logo/TV CHOSUN 2.png",TV CHOSUN 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/TV%20CHOSUN%202-playlist.m3u8
+
 
 
 
@@ -2339,9 +2359,11 @@ https://backup.760515.xyz/playlist/tvN%20SHOW-playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C01143.tving" tvg-logo="https://pjytv.760515.xyz/logo/tvN DRAMA.png",tvN DRAMA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/tvN%20DRAMA-playlist.m3u8
+
 
 
 
@@ -2567,9 +2589,11 @@ https://backup.760515.xyz/playlist/tvN%20STORY-playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C17141.tving" tvg-logo="https://pjytv.760515.xyz/logo/채널A플러스.png",채널A플러스
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8
+
 
 
 
@@ -2793,9 +2817,11 @@ https://backup.760515.xyz/playlist/LIFETIME-playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C00579.tving" tvg-logo="https://pjytv.760515.xyz/logo/Mnet.png",Mnet
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/Mnet-playlist.m3u8
+
 
 
 
@@ -3020,9 +3046,11 @@ https://gslb-fastcdn.uplus.co.kr/mbn.stream/tsmux.noll_master.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C00708.tving" tvg-logo="https://pjytv.760515.xyz/logo/MBN.png",MBN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/MBN-playlist.m3u8
+
 
 
 
@@ -3249,6 +3277,7 @@ https://backup.760515.xyz/playlist/%EC%A4%91%ED%99%94TV-playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="C17341.tving" tvg-logo="https://pjytv.760515.xyz/logo/히스토리.png",히스토리
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-playlist.m3u8
@@ -3363,9 +3392,11 @@ https://backup.760515.xyz/playlist/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-playlist
 
 
 
+
 #EXTINF:-1 tvg-id="C01723.tving" tvg-logo="https://pjytv.760515.xyz/logo/연합뉴스TV.png",연합뉴스TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4TV-playlist.m3u8
+
 
 
 
@@ -3593,6 +3624,7 @@ https://jmp2.uk/stvp-KRBD2400001XD
 
 
 
+
 #EXTINF:-1 tvg-id="C17142.tving" tvg-logo="https://pjytv.760515.xyz/logo/MBN 플러스.png",MBN 플러스
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/MBN%20%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8
@@ -3708,9 +3740,11 @@ https://backup.760515.xyz/playlist/MBN%20%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3
 
 
 
+
 #EXTINF:-1 tvg-id="814763.naver" tvg-logo="https://backup.760515.xyz/logo/KBS드라마.png",KBS드라마
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-01/kbsndrama-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuZHJhbWEuZ3NjZG4ua2JzLmNvLmtyL2tic25kcmFtYS0wMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDA1NjA5fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=mWSj2sIpDN3MhyEVbuzL4GKlBFpDSXtSKa~C0-AgrNQOzjuhtKe7pXTyk1lDE7Kqzbunxg5ABfNi-Sq448sL10Y4SpSeDoT6pOyixpiAtRqd4a8dAll0eFzViGXzP34i2t5~nmwOkq421dS5sNzdZ4sno7kio~aAefaf5RP5VOpjG57XHQt3iy8LE7nD~tBw98RlQu0ilT8EDAxYS9uLon0PnaWPIyRTQ64ZSBIudcfy-EQyzNS1yrpybOI9kdtjyLQo-XZx1ogkwlSDasDXEtFbbNpKbUnKio4~lSI3WKMRhLPnlf7FgSZf~-GUyCT~UJX54RSqKQk-Aw5PzQ2~8g__
+https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-01/kbsndrama-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuZHJhbWEuZ3NjZG4ua2JzLmNvLmtyL2tic25kcmFtYS0wMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDI3MTU0fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=CLxDcK2zqm2MnGOTmf~jwgFJqEWtZawgoeo-X~a-XFH3D16VSk2y0BiEeOAxccoeStfJDWisd9KpR2pJPhZ3jylPKwJEYBDxEhK8Lx0UdZWQ0mI3x0ibktb8BP4UaKWxPxjQehM9Ea6LOiiGKe7KteA5l46d~wg-EUrRazFiS4pL32x391wl66Ro0lol~wVmcwJIUqzOV6qpp54zOCTE6857kDfpjpcvmmzCbdlKMWxBMvthCkhT4YwROK0Mhr4s2AqbF5MBeU20TqohzfMi8UncDG-jpCQXvYwaJCkpKouvi8VQvNS3GDNtURHIcO3V7GiEZGPgv4dSgP-6yU7Lfw__
+
 
 
 
@@ -3824,7 +3858,8 @@ https://kbsndrama.gscdn.kbs.co.kr/kbsndrama-01/kbsndrama-01_sd.m3u8?Policy=eyJTd
 
 #EXTINF:-1 tvg-id="814811.naver" tvg-logo="https://backup.760515.xyz/logo/KBS조이.png",KBS조이
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://kbsnjoy.gscdn.kbs.co.kr/kbsnjoy-02/kbsnjoy-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuam95LmdzY2RuLmticy5jby5rci9rYnNuam95LTAyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgwMDU1Njd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=QZs46qKFxciqedjmX36Ml8EwTEyt2ZHWNgq6p-3aBwH8D-9F~7XvhEFe7l1s6MKQpkqnObkJQHKEtVXS0atmPlDXQIqCX0w1KnvpfCgj8sPgttoZSRWykUT3nl0Rqzr687SUWvJufNt1NLxFWQOKCrcswoKj0nVSiufYE2wM4rUk9hhsas2bqC-pXysj2NMsXRup~TuBBCqTTHFty7u9UEm4bENHtCGD9zgx3Z~IsopPRiUKY2pFn9HpI4R3uOeCwb6WdAkzdNZAPnbRGUpwC7USImTYBHdgAmSrdlJOh2wc2648jn5Z4VO0886YYUxoSgq6HVOVm1saNSiaeEwNLg__
+https://kbsnjoy.gscdn.kbs.co.kr/kbsnjoy-02/kbsnjoy-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNuam95LmdzY2RuLmticy5jby5rci9rYnNuam95LTAyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgwMjcyMTJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=mCv2S48w8aWJsZ6y6xdRlIHIAWC~ufBeBEG~e1bvcvFYDG-kvrcWWZOFXF4XPD4saSzuw3Scd-87lkesA68fHLVPT-3cgsH67ElF2T3xVtbJlCiA7575PDacSDcPy31YtN-iuWW~YdFCjoQVXtlkmJGo-sOZ9kHL~e~c7~jOqHzXUBit00YJeDTanroVtPuNshYEiil9wjN1KAQ2tjFAlhp2uDggz787QTT1zDsA5LhGCO~LhOkRmP5NGFa8UJSze1ZgY45rekIk-j7h5kBh9IuTYUuWfHxuZE9NUEYvhph7bQtiC8xBRsvDvBf2xb9ugUh227ggT9yGMu-5i2HgxQ__
+
 
 
 
@@ -3938,7 +3973,8 @@ https://kbsnjoy.gscdn.kbs.co.kr/kbsnjoy-02/kbsnjoy-02_sd.m3u8?Policy=eyJTdGF0ZW1
 
 #EXTINF:-1 tvg-id="815543.naver" tvg-logo="https://backup.760515.xyz/logo/KBS키즈.png",KBS키즈
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAwNTU1MH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=nMOqB8vPLKNXTrnS7uZroa5IzbnqSOsKjpJsRyeuL1u3sxcqFEb6u6J55BMKi14SBLHiU7L36noU9o2cPcP0h4vovgeElXUBoD7S~Vn2hJs~wtRslicZkj2FLUcfl17KEPkpNfuuN8fB9UPO8q9nZxgGdWCGDsbKS2BXFvuzMrPzs-0H-L3Je6BB6RzxkqQ7AOLrWsnCrc4bn1u86X0hSyAvkw9yPGqmJfWpMbrS3ceMT~Lef3NDywkjxRqWsl0ewjnzGOlyKhlCOeoc6KU667tBcB4sCjddoMplGtGbbKVz0jva3PiQxycCxawkf0DbtB5knmzURA6J1RFyUHnpNA__
+https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNua2lkcy5nc2Nkbi5rYnMuY28ua3Iva2JzbmtpZHMtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAyNzIwMn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=VAQshoeDkDsfpjoS8rLPkqRVr7iVgndl3mw~hVxUnBxjH7lqdbgC1CGJSmcpmHPUfgIGwUMD1Iuw6ekqS1hcHMmU~-V3jEPFy7ilHj~bXKNX8~aj7dRca3Dyp2N~Nrz-JM2HjkCGiwxkmkwXkCDDIRB0guuyZSWm5tWUIdd9iqjIh0O9YsruZbcN8y5gX59yz1GoTXB1wJHOF3uk2NybEa1UtXTsBsggMK6gauCtSEnzBh6115War47tqgSmCpW-DrsRetpOLdV6PhY2FxFgcA5SLmz3A8Av15dMp2WeQgilJ0HCIp7pfGJURzWvof8roEWget-UGJ-vx2PZ~QJR2g__
+
 
 
 
@@ -4052,7 +4088,8 @@ https://kbsnkids.gscdn.kbs.co.kr/kbsnkids-01/kbsnkids-01_sd.m3u8?Policy=eyJTdGF0
 
 #EXTINF:-1 tvg-id="814942.naver" tvg-logo="https://backup.760515.xyz/logo/KBS LIFE.png",KBS LIFE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAwNTYxM319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=l4hDrIIMSl483ZQ-Y-n9iOb9lp9ImNXm2z5i4vOgSLslX61yVvTST-RJDapkBkWRd~XO29sqE-tlPpMMfPMQBAYMTCzvJMKSNjjHutfPDb9N7Uj8nyWnO7NcYUUwus-yerkEJ4W7eB-lX5GPdNTQ~dnERgtLiAxjjpb5orXQA2WV4JJswbqPx29ODukcb~F8ZUv7rksdaCpVy1zhGjTPn9QwGXsKEjgKcIcx~037-BbPKU0ue~B49-fCfb1eqafRJUxpU3XdIs9yZY1tHnj55rlpAV3~4BTfuMI7-DzEaAyztvCs5PPq8ieRpAoH8Nfp7XCw7m7zH4fMxs4~reDt0Q__
+https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNubGlmZS5nc2Nkbi5rYnMuY28ua3Iva2JzbmxpZmUtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAyNzE1Nn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=EH9wfhH-o8qOVcPFiXfpbaS0atWCXdDt8hpqCd-L0Ylqvc4DIZxq6rimyv1aZxSGQtcJ4Dov4lgwi1i2olGoEopqOjbFszPziDAlLOu~QiApGtkCzwNPn6BLt3jSi48RkJRlzRjdwENcjGJ9qoDGhyV1gR4RrMB5yL92G5gcUQsMLVd9~t1ObFxpl2lSoYudUmgQt31GoXIeOU~9dq5hq-d29pvCO-7gUkaEADhqT5fYC74DcJDphP7Rs~dHP4F7GYHl23Djb2Y~M8~LoH5ocH3OkQRiTKeYkT42wdUglh75UitJcBoweWX9pwHo1xS9utsn3E3DeFqb9ubLXDGPoQ__
+
 
 
 
@@ -4166,7 +4203,8 @@ https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-01/kbsnlife-01_sd.m3u8?Policy=eyJTdGF0
 
 #EXTINF:-1 tvg-id="815555.naver" tvg-logo="https://backup.760515.xyz/logo/KBS Story.png",KBS Story
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAwNTU0OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=TUg~7eHzJYHo4CC1ORcE6G~RsnWHSHI7kVv62zYnwj-1IirESyXaH~g0b7XDcFzPV18b53ouMVp1xXC6RkrlP9BbKc7BT1cAkvuLl67VIWb4FLN4kmOi57~cDgPgQCzsrjWv08-0PMUcKt5Svv3ViAV2gaP~YdIv8e9Hbli1GMS7o0sA0ByMqeibwqgZozn4OaQ5tzJGELFz8GzCEpTXiwTQRNldAXqqHVtluO4M1~WBZxvCtxObM-8SDMy9sNkpa9mzcrYrkidGPXxANwtVm4tA5E56PyPC2mB2LPq1egn2Th74I2sXhBZodnrIlxCPFXCWr08MaOPKqteFKWmSlw__
+https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAyNzE1OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=DC9AwClckA665vGY8UJEjztlWDIht5kqjr1c7Mro-8CXGDeW1o63Y7eUKU9-u6j~qIoHJaQwOnXa~w6g1I2seEngTd7GQjPS~6DhmC80GODU9jFUDrc4SF49ea~0xGTgx-6TodW186Aa~NKVIa8S8YXczVPA9mfxNjKPAV7VeglZhRRCsbugw-hSbt7VIA5mh3YEAKqCC7PzQ19ubX-JCoRSHarzKoeHjkA7-7by1nzhZXwlRzhSBGTH5~aHnSjLzZJCxhP~lZFDYlSJkqmYbh0XHVs-FuUwExOdnKqIwi-IlF1WS-qjbDxfwQ8WVXZkfFLUx1wgOwiqtJqPD~eUiw__
+
 
 
 
@@ -4280,7 +4318,8 @@ https://kbsnw.gscdn.kbs.co.kr/kbsnw-01/kbsnw-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiO
 
 #EXTINF:-1 tvg-id="케이블 KBS WORLD.daum" tvg-logo="https://backup.760515.xyz/logo/KBS WORLD.png",KBS WORLD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAwNTUzN319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=dNGrd1sFcdgav64DbFvIfZEA6XNZ-J2SRYlnlWDqYe~IEXFPZbzPJ5xqMAB1Cyfg1KozUhlgMO1756w-Ln7nZ-WFuQk0brvGA1N1BWfchWhfsjL1TpBMyfNS96uJThqaBJ7EvhR-SNUGBnUotXgrGhGVZzTB7rgJAyJzZbnaFKBZoY8y5b20BEokAojUmLOnhZYUWTfT59RqvMETbsWkXb~ULU1AlDre4mo6wCWeE2A7w2xNYeAzGI5sX~2nXII0VKhlx5iKrllLnYOWmh~4Aah0sUkSgHfJSkyKq1pgxqz1oHIoRAqIbkam1sXx9oN3EN7O6GG8ga4JzCXIRcH2tA__
+https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAyNzEzOH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=A7V1kHlzq6EU5vNUdTxq6ZrvtkuZ-YEF74Eet1PKAJQ~W8dh-npZDvO38drIMQ7nV9NNsGylX1h870OD8iOr0-hqeMMffbnmKOnHGjulSI14Jw7EwptCZeu9pGILYBMIdV-EotD0QAkhlCn3IhIKFOF2q5zWGIsgj7-haVKgQjdBLroX8ic9hgLxQDUuYuHTJ5kxBPaFVkY02JfIas~aNgmpfAaYgIV~iUfe12DR~nOXlHsNS7NXvY0A~By5sCl2ZqQhzheFQmKWUFmMGlwy6i4Bmgi0zNF82WYxy-PcWVQI0S9SXmmcJhrvLPwbrUNScfbJMgpr2vHgzgamb3UWpw__
+
 
 
 
@@ -4394,7 +4433,8 @@ https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiO
 
 #EXTINF:-1 tvg-id="kr035" tvg-logo="https://backup.760515.xyz/logo/KBS뉴스.png",KBS뉴스
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDA1NTY4fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=JxmrRt4i7m7X-Spp9RqPOUIzpGhdYwnhrsPIvozB~v44tCTzbI5xzHDYpJ8h5UNQjizu-wYD7BxFXD8Nc2dw2Kr-C7xCPqi86WbdCb2tEyTNvujCmMOH91EX6NHUGfXceub2UOuILBgiyJiLPICQFw3HabLDMDr0-8Kuy74HvNm2K2O0wt8-E40GBin~wcVaMCozz8enkpNLN7ghlp26q0S9OvGB6EfQojZ7rUQMRvR74XYDKTe97gt5vH609UPN~xdxUjmS7gHHM7~9daZHQax-naAVvjpVMSoOO27ILGCW0Jfvh6ZG7mILd7kc6v9Xh9MkFsR3t9KlkGKRmgmbNg__
+https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDI3MjAzfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=TJRH-EPNInjsDZEFKAvIpnLkWYkyYwME~ELGxgEKQ0D8FgdYaQhCWfWOD7OS5X0yfDW5V7PdE5l9SWe-q2z5lM0syLhCS-w4f5S9Lwl8KKy2-VP2m24lxb~y2vNWda8sOOqlOE~D~brzw~T2X9Pe8mUNGysk621Kdf0spp4OtYVafhOjocHqDmiFKp7BDKky3CXw8xKSZ-j6UenBuehEThxA3s0SRJoG80qNX3vvIuTmJRvBSV0T3OCsGVKgvQlHWnkBQ7uU~k3dIl9B19-G0PxFXeQtvEBF9gN6OHSgL98m-u1oN2z6yvRDGgTQSaYhwY5zIkz3AtEC7AyzL2GCqg__
+
 
 
 
@@ -4620,9 +4660,11 @@ https://tvlive.sbs.co.kr/sbspluspc/sbsplus1.stream/playlist.m3u8?token=eyJ0eXAiO
 
 
 
+
 #EXTINF:-1 tvg-id="814799.naver" tvg-logo="https://backup.760515.xyz/logo/SBS퍼니.png",SBS퍼니
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://tvlive.sbs.co.kr/sbsetvpc/sbsetv1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc4NDM2MTIsInBhdGgiOiIvc2JzZXR2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjE1Y2IxNWVmLTU1MzQtNDcyNi1hYWJlLTFjNDhkMWU0ZmIwZiIsImlhdCI6MTc5NzgzNjQxMn0.GBAdsWoJEoyZe6zaOq6-PtyPMJMbFUkLubFd-mjjPAo
+
 
 
 
@@ -4848,9 +4890,11 @@ https://tvlive.sbs.co.kr/sbsfil/sbsfil1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV
 
 
 
+
 #EXTINF:-1 tvg-id="814879.naver" tvg-logo="https://backup.760515.xyz/logo/SBS골프.png",SBS골프
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://tvlive.sbs.co.kr/sbsgolf/sbsgolf1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc4NDM2MjUsInBhdGgiOiIvc2JzZ29sZjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI2YmRjNTFkNS1iYzc4LTQwY2UtODU0OC0zMThiZWMyM2EyNDMiLCJpYXQiOjE3OTc4MzY0MjV9.k0oQRURJ6tuV_Ji5IIN-v-QSoFg5_eAAHpY7fZeEYkY
+
 
 
 
@@ -5076,9 +5120,11 @@ https://tvlive.sbs.co.kr/sbsgolf2/sbsgolf21.stream/playlist.m3u8?token=eyJ0eXAiO
 
 
 
+
 #EXTINF:-1 tvg-id="814863.naver" tvg-logo="https://backup.760515.xyz/logo/SBS스포츠.png",SBS스포츠
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://tvlive.sbs.co.kr/sbsespn/sbsespn1.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc4NDM2MjAsInBhdGgiOiIvc2JzZXNwbjEuc3RyZWFtIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI1MTQxOTMyYS01NDQ1LTQzMTctYTEwNi01YjU4NGExN2MwMzIiLCJpYXQiOjE3OTc4MzY0MjB9.4rnhnRqKEEHVL7li4AlnwCcz2j51KWxVy5WBDU6cL8E
+
 
 
 
@@ -5304,9 +5350,11 @@ https://tvlive.sbs.co.kr/sbscnbc/sbscnbc1.stream/playlist.m3u8?token=eyJ0eXAiOiJ
 
 
 
+
 #EXTINF:-1 tvg-id="814817.naver" tvg-logo="https://backup.760515.xyz/logo/MBC에브리원.png",MBC에브리원
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=6061AC13E31634043441552830912B4D25453B650F0792F535A0EFa2F68032E651aD23F73FB29B4CA0B13701F0b9D1D85094BE1C718C6FB21889EC4190964EC9D3D780B39E0B5F534D6A887115F45B821D9C0A644062368D58E17AA25A65C947B4F293BE4DD49F095F455318CD9BBF89552A75E603DAECD530363DF896A533D5&v=3
+
 
 
 
@@ -5532,9 +5580,11 @@ https://mbcmottsd.imbc.com/plus_mbcm_sd/_definst_/mbcm_sd.stream/chunklist.m3u8?
 
 
 
+
 #EXTINF:-1 tvg-id="814944.naver" tvg-logo="https://backup.760515.xyz/logo/MBC ON.png",MBC ON
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://mbconottsd.imbc.com/plus_mbcon_sd/_definst_/mbcon_sd.stream/chunklist.m3u8?_lsu_sa_=6D912E16B3093D843547552D30D1A44125893285FC07121C30001Ea2866238E63Fa6733C3822134480273921E0b381B25290BFA5F3741B37A729895E711E23A507DA67989AE5A48E4218D608D2F368EED23056BF34BC8E7B689C0B79FA767EA73353B393F6FF99554F5AF3BB66AB1A8E4E17242DDEAD59665BF0AFC670ECE90B&v=3
+
 
 
 
@@ -5760,9 +5810,11 @@ https://m-mbcnetlive.imbc.com/mbcnet_onair/_definst_/mbcnet_500k.stream/chunklis
 
 
 
+
 #EXTINF:-1 tvg-id="케이블 아리랑 TV.daum",아리랑TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://epg.pw/stream/f71b00bffdc25476502479870351e7f801879a9b7bbce6bc77332b7f8b0dbd7a.m3u8
+
 
 
 
@@ -5988,9 +6040,11 @@ https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr047" tvg-logo="https://backup.760515.xyz/logo/ABN.png",ABN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
+
 
 
 
@@ -6216,9 +6270,11 @@ http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr049" tvg-logo="https://backup.760515.xyz/logo/국민방송.png",국민방송
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://mlive.ktv.go.kr/live/klive_m.stream/playlist.m3u8
+
 
 
 
@@ -6444,9 +6500,11 @@ https://live.knou.ac.kr/knou1/live1/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="2438226.naver" tvg-logo="https://backup.760515.xyz/logo/EBS2.png",EBS2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+
 
 
 
@@ -6672,9 +6730,11 @@ https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="814969.naver" tvg-logo="https://backup.760515.xyz/logo/EBS+2.png",EBS+2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+
 
 
 
@@ -6900,9 +6960,11 @@ https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr055",한국영화1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=595
+
 
 
 
@@ -7128,9 +7190,11 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=743
 
 
 
+
 #EXTINF:-1 tvg-id="kr057",한국영화3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=742
+
 
 
 
@@ -7356,9 +7420,11 @@ http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/pla
 
 
 
+
 #EXTINF:-1 tvg-id="케이블 아리랑 TV.daum-2" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
 
 
 
@@ -7584,9 +7650,11 @@ https://freem3u.xyz/api/live/play.m3u8?vid=111
 
 
 
+
 #EXTINF:-1 tvg-id="kr061" tvg-logo="https://i.imgur.com/01UmXRe.png",BBS TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+
 
 
 
@@ -7812,6 +7880,7 @@ https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr063" tvg-logo="https://i.imgur.com/JiSfEBv.png",CJ OnStyle
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
@@ -7926,9 +7995,11 @@ https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr064" tvg-logo="https://i.imgur.com/OYmOL20.png",CJ OnStyle+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
+
 
 
 
@@ -8155,9 +8226,11 @@ https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="애니박스.kr" tvg-logo="https://pjytv.760515.xyz/logo/ANIBOX.png",ANIBOX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/ANIBOX-playlist.m3u8
+
 
 
 
@@ -8383,9 +8456,11 @@ https://backup.760515.xyz/playlist/%EC%95%A0%EB%8B%88%EB%A7%A5%EC%8A%A4-playlist
 
 
 
+
 #EXTINF:-1 tvg-id="C06941.tving" tvg-logo="https://pjytv.760515.xyz/logo/투니버스.png",투니버스
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/%ED%88%AC%EB%8B%88%EB%B2%84%EC%8A%A4-playlist.m3u8
+
 
 
 
@@ -8611,9 +8686,11 @@ https://tvlive.sbs.co.kr/sbskpop/sbskpop1.stream/playlist.m3u8?token=eyJ0eXAiOiJ
 
 
 
+
 #EXTINF:-1 tvg-id="2438226.naver-2" tvg-logo="https://i.imgur.com/62oo8Bx.png",EBS Kids
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+
 
 
 
@@ -8839,9 +8916,11 @@ https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr068" tvg-logo="https://i.imgur.com/yzwtMOC.png",GCN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+
 
 
 
@@ -9067,9 +9146,11 @@ https://etv.publichs.com/live5.stream/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr070" tvg-logo="https://i.imgur.com/ETPQwui.png",GS My Shop
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
+
 
 
 
@@ -9295,9 +9376,11 @@ https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr072" tvg-logo="https://i.imgur.com/Ey7Htm8.png",Gugak TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+
 
 
 
@@ -9523,9 +9606,11 @@ http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr074" tvg-logo="https://i.imgur.com/JM4rxGU.png",HLAJ-DTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
+
 
 
 
@@ -9751,9 +9836,11 @@ http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr076" tvg-logo="https://i.imgur.com/lthyx2P.png",HLAN-DTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+
 
 
 
@@ -9979,9 +10066,11 @@ http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr078" tvg-logo="https://i.imgur.com/3VSuYsn.png",HLAT-DTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+
 
 
 
@@ -10207,9 +10296,11 @@ http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr080" tvg-logo="https://i.imgur.com/ABdmZMc.png",HLCG-DTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+
 
 
 
@@ -10435,9 +10526,11 @@ https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr082" tvg-logo="https://i.imgur.com/LlYQR8m.png",HLCT-DTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
+
 
 
 
@@ -10663,9 +10756,11 @@ https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr085" tvg-logo="https://i.imgur.com/byss0Ld.png",HLDQ-DTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+
 
 
 
@@ -10891,9 +10986,11 @@ http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr087" tvg-logo="https://i.imgur.com/iAz0Psw.png",HLKJ-DTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 http://123.140.197.22/stream/1/play.m3u8
+
 
 
 
@@ -11065,9 +11162,11 @@ https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr088" tvg-logo="https://i.imgur.com/IcexRXG.png",Home & Shopping
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
+
 
 
 
@@ -11293,9 +11392,11 @@ https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr090" tvg-logo="https://i.imgur.com/DoNOuZE.png",Hyundai Home Shopping + Shop
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
+
 
 
 
@@ -11521,9 +11622,11 @@ http://119.77.96.184:1935/chn05/chn05/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="815090.naver" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png",KTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+
 
 
 
@@ -11749,9 +11852,11 @@ https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr094" tvg-logo="https://i.imgur.com/bXe7tYE.png",Lotte OneTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
+
 
 
 
@@ -11977,9 +12082,11 @@ http://mytv.dothome.co.kr/ch/catv/28.php
 
 
 
+
 #EXTINF:-1 tvg-id="kr096" tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png",MNB World
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd
+
 
 
 
@@ -12205,9 +12312,11 @@ https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="kr098" tvg-logo="https://i.ibb.co/yPDhKBp/rutc-logo.jpg",RUTC TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8
+
 
 
 
@@ -12433,9 +12542,11 @@ https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720
 
 
 
+
 #EXTINF:-1 tvg-id="kr100" tvg-logo="https://i.imgur.com/BgbJp5X.png",Shopping NT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://live.shoppingntmall.com/live/10011.m3u8
+
 
 
 
@@ -12661,9 +12772,11 @@ https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://pjytv.760515.xyz/logo/YTN2.png",YTN2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/YTN2-playlist.m3u8
+
 
 
 
@@ -12887,9 +13000,11 @@ https://backup.760515.xyz/playlist/YTN%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4-playl
 
 
 
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://pjytv.760515.xyz/logo/EBS1.png",EBS1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://backup.760515.xyz/playlist/EBS1-playlist.m3u8
+
 
 
 
@@ -13113,8 +13228,10 @@ https://backup.760515.xyz/playlist/%EA%B5%AD%ED%9A%8C%EB%B0%A9%EC%86%A1(NATV)-pl
 
 
 
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://backup.760515.xyz/logo/MBC드라마넷.png",MBC드라마넷
 https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=6B61831F33DC3FB48D41E59B38F13243354B3195290C82143320E7aD861B33567BaC93153E026C43B03A3E81A5bC61BC98F5054E0B819DD669ED1704E0B4FE7429D47A960BBEF276F687F0FBA324CF17E913787AC3B8E7B32B80C92EE44390D300445751E75AC44985E0F6B26AED4E3EA985D9F28EBC39B65D9FD7338FE90023&v=3
+
 
 
 
@@ -13337,8 +13454,10 @@ https://cdnlive179.smartucc.kr/smartlive/312/46324be24454bd98f785039457ac695d/pl
 
 
 
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://backup.760515.xyz/logo/문화유산채널.png",문화유산채널
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=14
+
 
 
 
