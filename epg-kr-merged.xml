@@ -132,27 +132,6 @@
   <channel id="815090.naver">
     <display-name>KTV 국민방송</display-name>
   </channel>
-  <programme start="20261221085000 +0900" stop="20261221095500 +0900" channel="814592.naver">
-    <title lang="ko">좋은아침</title>
-  </programme>
-  <programme start="20261221095500 +0900" stop="20261221103000 +0900" channel="814592.naver">
-    <title lang="ko">SBS 10 뉴스</title>
-  </programme>
-  <programme start="20261221103000 +0900" stop="20261221110000 +0900" channel="814592.naver">
-    <title lang="ko">세상에서 가장 아름다운 여행</title>
-  </programme>
-  <programme start="20261221110000 +0900" stop="20261221120000 +0900" channel="814592.naver">
-    <title lang="ko">보석이네 건강 수다</title>
-  </programme>
-  <programme start="20261221120000 +0900" stop="20261221124500 +0900" channel="814592.naver">
-    <title lang="ko">SBS 12 뉴스</title>
-  </programme>
-  <programme start="20261221124500 +0900" stop="20261221130000 +0900" channel="814592.naver">
-    <title lang="ko">반짝반짝 마미두</title>
-  </programme>
-  <programme start="20261221130000 +0900" stop="20261221140000 +0900" channel="814592.naver">
-    <title lang="ko">오늘부터, 인생 2막</title>
-  </programme>
   <programme start="20261221140000 +0900" stop="20261221153000 +0900" channel="814592.naver">
     <title lang="ko">뉴스브리핑</title>
   </programme>
@@ -189,26 +168,17 @@
   <programme start="20261222002000 +0900" stop="20261222015000 +0900" channel="814592.naver">
     <title lang="ko">꼬리에 꼬리를 무는 그날 이야기</title>
   </programme>
-  <programme start="20261221084000 +0900" stop="20261221092000 +0900" channel="814582.naver">
-    <title lang="ko">일일드라마 엄마가 미쳤어요</title>
+  <programme start="20261222015000 +0900" stop="20261222050000 +0900" channel="814592.naver">
+    <title lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)</title>
   </programme>
-  <programme start="20261221092000 +0900" stop="20261221100000 +0900" channel="814582.naver">
-    <title lang="ko">일일드라마 욕망의 덫</title>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="814592.naver">
+    <title lang="ko">지적인 잡담</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221104000 +0900" channel="814582.naver">
-    <title lang="ko">인간극장 스페셜</title>
+  <programme start="20261222060000 +0900" stop="20261222062500 +0900" channel="814592.naver">
+    <title lang="ko">모닝와이드</title>
   </programme>
-  <programme start="20261221104000 +0900" stop="20261221111000 +0900" channel="814582.naver">
-    <title lang="ko">KBS 아침 뉴스타임</title>
-  </programme>
-  <programme start="20261221111000 +0900" stop="20261221124000 +0900" channel="814582.naver">
-    <title lang="ko">말자쇼</title>
-  </programme>
-  <programme start="20261221124000 +0900" stop="20261221135000 +0900" channel="814582.naver">
-    <title lang="ko">영화가 좋다</title>
-  </programme>
-  <programme start="20261221135000 +0900" stop="20261221150000 +0900" channel="814582.naver">
-    <title lang="ko">무엇이든 물어보세요 스페셜</title>
+  <programme start="20261222062500 +0900" stop="20261222074000 +0900" channel="814592.naver">
+    <title lang="ko">모닝와이드</title>
   </programme>
   <programme start="20261221150000 +0900" stop="20261221151500 +0900" channel="814582.naver">
     <title lang="ko">KBS 뉴스타임</title>
@@ -252,32 +222,20 @@
   <programme start="20261222001500 +0900" stop="20261222011500 +0900" channel="814582.naver">
     <title lang="ko">스모킹 건</title>
   </programme>
-  <programme start="20261221082500 +0900" stop="20261221093000 +0900" channel="814574.naver">
-    <title lang="ko">아침마당</title>
+  <programme start="20261222011500 +0900" stop="20261222012500 +0900" channel="814582.naver">
+    <title lang="ko">KBS 재난방송센터</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221100000 +0900" channel="814574.naver">
-    <title lang="ko">KBS 뉴스 930</title>
+  <programme start="20261222012500 +0900" stop="20261222050000 +0900" channel="814582.naver">
+    <title lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221111000 +0900" channel="814574.naver">
-    <title lang="ko">무엇이든 물어보세요</title>
+  <programme start="20261222050000 +0900" stop="20261222060500 +0900" channel="814582.naver">
+    <title lang="ko">무엇이든 물어보세요 스페셜</title>
   </programme>
-  <programme start="20261221111000 +0900" stop="20261221120000 +0900" channel="814574.naver">
-    <title lang="ko">TV쇼 진품명품</title>
+  <programme start="20261222060500 +0900" stop="20261222063500 +0900" channel="814582.naver">
+    <title lang="ko">TV 유치원</title>
   </programme>
-  <programme start="20261221120000 +0900" stop="20261221130000 +0900" channel="814574.naver">
-    <title lang="ko">KBS 뉴스 12</title>
-  </programme>
-  <programme start="20261221130000 +0900" stop="20261221135000 +0900" channel="814574.naver">
-    <title lang="ko">네트워크 공동기획 문화스케치</title>
-  </programme>
-  <programme start="20261221135000 +0900" stop="20261221140000 +0900" channel="814574.naver">
-    <title lang="ko">생활의 발견 스페셜</title>
-  </programme>
-  <programme start="20261221140000 +0900" stop="20261221141000 +0900" channel="814574.naver">
-    <title lang="ko">KBS 뉴스</title>
-  </programme>
-  <programme start="20261221141000 +0900" stop="20261221150000 +0900" channel="814574.naver">
-    <title lang="ko">다큐 인사이트</title>
+  <programme start="20261222063500 +0900" stop="20261222073000 +0900" channel="814582.naver">
+    <title lang="ko">걸어서 세계속으로 트래블홀릭</title>
   </programme>
   <programme start="20261221150000 +0900" stop="20261221151000 +0900" channel="814574.naver">
     <title lang="ko">세계는 지금 스페셜</title>
@@ -321,32 +279,23 @@
   <programme start="20261222001500 +0900" stop="20261222010500 +0900" channel="814574.naver">
     <title lang="ko">KBS 네트워크 특선 세상다반사</title>
   </programme>
-  <programme start="20261221085000 +0900" stop="20261221093000 +0900" channel="814588.naver">
-    <title lang="ko">가족관계증명서</title>
+  <programme start="20261222010500 +0900" stop="20261222021500 +0900" channel="814574.naver">
+    <title lang="ko">무엇이든 물어보세요</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221094500 +0900" channel="814588.naver">
-    <title lang="ko">930 MBC 뉴스</title>
+  <programme start="20261222021500 +0900" stop="20261222030500 +0900" channel="814574.naver">
+    <title lang="ko">생활의 발견</title>
   </programme>
-  <programme start="20261221094500 +0900" stop="20261221104500 +0900" channel="814588.naver">
-    <title lang="ko">기분 좋은 날</title>
+  <programme start="20261222030500 +0900" stop="20261222050000 +0900" channel="814574.naver">
+    <title lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)</title>
   </programme>
-  <programme start="20261221104500 +0900" stop="20261221111500 +0900" channel="814588.naver">
-    <title lang="ko">뽀뽀뽀 좋아좋아</title>
+  <programme start="20261222050000 +0900" stop="20261222051000 +0900" channel="814574.naver">
+    <title lang="ko">생활의 발견 스페셜</title>
   </programme>
-  <programme start="20261221111500 +0900" stop="20261221114500 +0900" channel="814588.naver">
-    <title lang="ko">찾아가는 꾸러기교실</title>
+  <programme start="20261222051000 +0900" stop="20261222060000 +0900" channel="814574.naver">
+    <title lang="ko">내고향 스페셜</title>
   </programme>
-  <programme start="20261221114500 +0900" stop="20261221120000 +0900" channel="814588.naver">
-    <title lang="ko">톰토미</title>
-  </programme>
-  <programme start="20261221120000 +0900" stop="20261221122500 +0900" channel="814588.naver">
-    <title lang="ko">12 MBC 뉴스</title>
-  </programme>
-  <programme start="20261221122500 +0900" stop="20261221132500 +0900" channel="814588.naver">
-    <title lang="ko">MBC 네트워크특선</title>
-  </programme>
-  <programme start="20261221132500 +0900" stop="20261221135500 +0900" channel="814588.naver">
-    <title lang="ko">뽀뽀뽀 좋아좋아 스페셜</title>
+  <programme start="20261222060000 +0900" stop="20261222075000 +0900" channel="814574.naver">
+    <title lang="ko">KBS 뉴스광장</title>
   </programme>
   <programme start="20261221135500 +0900" stop="20261221155500 +0900" channel="814588.naver">
     <title lang="ko">2시 뉴스 외전</title>
@@ -376,7 +325,7 @@
     <title lang="ko">오은영 리포트 결혼지옥</title>
   </programme>
   <programme start="20261221224000 +0900" stop="20261221233000 +0900" channel="814588.naver">
-    <title lang="ko">더플레이 놀이전쟁 프리퀄</title>
+    <title lang="ko">더 플레이 놀이전쟁 프롤로그</title>
   </programme>
   <programme start="20261221233000 +0900" stop="20261221234500 +0900" channel="814588.naver">
     <title lang="ko">너의 그라운드 프리미어</title>
@@ -387,14 +336,17 @@
   <programme start="20261222000500 +0900" stop="20261222013000 +0900" channel="814588.naver">
     <title lang="ko">특집 놀면 뭐하니?</title>
   </programme>
-  <programme start="20261221080000 +0900" stop="20261221101000 +0900" channel="C00551.tving">
-    <title lang="ko">무쇠소녀단3 (4회)</title>
+  <programme start="20261222013000 +0900" stop="20261222050000 +0900" channel="814588.naver">
+    <title lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)</title>
   </programme>
-  <programme start="20261221101000 +0900" stop="20261221120500 +0900" channel="C00551.tving">
-    <title lang="ko">그냥사람친구 (4회)</title>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="814588.naver">
+    <title lang="ko">오늘N</title>
   </programme>
-  <programme start="20261221120500 +0900" stop="20261221143000 +0900" channel="C00551.tving">
-    <title lang="ko">유 퀴즈 온 더 블럭 (373회)</title>
+  <programme start="20261222060000 +0900" stop="20261222062500 +0900" channel="814588.naver">
+    <title lang="ko">MBC 뉴스투데이</title>
+  </programme>
+  <programme start="20261222062500 +0900" stop="20261222075000 +0900" channel="814588.naver">
+    <title lang="ko">MBC 뉴스투데이</title>
   </programme>
   <programme start="20261221143000 +0900" stop="20261221161500 +0900" channel="C00551.tving">
     <title lang="ko">보검 매직컬2 (4회)</title>
@@ -402,41 +354,38 @@
   <programme start="20261221161500 +0900" stop="20261221174500 +0900" channel="C00551.tving">
     <title lang="ko">기프트 (5회)</title>
   </programme>
-  <programme start="20261221174500 +0900" stop="20261221190000 +0900" channel="C00551.tving">
+  <programme start="20261221174500 +0900" stop="20261221190500 +0900" channel="C00551.tving">
     <title lang="ko">기프트 (6회)</title>
   </programme>
-  <programme start="20261221190000 +0900" stop="20261221201000 +0900" channel="C00551.tving">
+  <programme start="20261221190500 +0900" stop="20261221201000 +0900" channel="C00551.tving">
     <title lang="ko">원더픽 (14회)</title>
   </programme>
   <programme start="20261221201000 +0900" stop="20261221220000 +0900" channel="C00551.tving">
     <title lang="ko">벌거벗은 세계사 (285회)</title>
   </programme>
-  <programme start="20261221220000 +0900" stop="20261221231000 +0900" channel="C00551.tving">
+  <programme start="20261221220000 +0900" stop="20261221231500 +0900" channel="C00551.tving">
     <title lang="ko">두번째 시그널 (6회)</title>
   </programme>
-  <programme start="20261221231000 +0900" stop="20261222005000 +0900" channel="C00551.tving">
+  <programme start="20261221231500 +0900" stop="20261222005000 +0900" channel="C00551.tving">
     <title lang="ko">보검 매직컬2 (4회)</title>
   </programme>
-  <programme start="20261222005000 +0900" stop="20261222022000 +0900" channel="C00551.tving">
+  <programme start="20261222005000 +0900" stop="20261222023000 +0900" channel="C00551.tving">
     <title lang="ko">놀라운 토요일 (447회)</title>
   </programme>
-  <programme start="20261221090000 +0900" stop="20261221100000 +0900" channel="C01582.tving">
-    <title lang="ko">친절한 진료실 스페셜 (68회)</title>
+  <programme start="20261222023000 +0900" stop="20261222043000 +0900" channel="C00551.tving">
+    <title lang="ko">서진이네 2 (2회)</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221105000 +0900" channel="C01582.tving">
-    <title lang="ko">입만 살았네 (48회)</title>
+  <programme start="20261222043000 +0900" stop="20261222045500 +0900" channel="C00551.tving">
+    <title lang="ko">유 퀴즈 온 더 블럭 특별판 - 스타 자기님을 찾아서</title>
   </programme>
-  <programme start="20261221105000 +0900" stop="20261221112000 +0900" channel="C01582.tving">
-    <title lang="ko">이혼숙려캠프 핫 클립 (6회)</title>
+  <programme start="20261222045500 +0900" stop="20261222055000 +0900" channel="C00551.tving">
+    <title lang="ko">너의 몸소리가 들려 (64회)</title>
   </programme>
-  <programme start="20261221112000 +0900" stop="20261221122000 +0900" channel="C01582.tving">
-    <title lang="ko">배우자 (137회)</title>
+  <programme start="20261222055000 +0900" stop="20261222070000 +0900" channel="C00551.tving">
+    <title lang="ko">잡학자들 (23회)</title>
   </programme>
-  <programme start="20261221122000 +0900" stop="20261221134000 +0900" channel="C01582.tving">
-    <title lang="ko">신의 구슬 (5회)</title>
-  </programme>
-  <programme start="20261221134000 +0900" stop="20261221150000 +0900" channel="C01582.tving">
-    <title lang="ko">신의 구슬 (6회)</title>
+  <programme start="20261222070000 +0900" stop="20261222080000 +0900" channel="C00551.tving">
+    <title lang="ko">슈퍼푸드의 힘 (244회)</title>
   </programme>
   <programme start="20261221150000 +0900" stop="20261221160000 +0900" channel="C01582.tving">
     <title lang="ko">냉장고를 부탁해 since 2014 화제의 요리 (40회)</title>
@@ -462,20 +411,23 @@
   <programme start="20261221234000 +0900" stop="20261222011000 +0900" channel="C01582.tving">
     <title lang="ko">신의 구슬 (5회)</title>
   </programme>
-  <programme start="20261221085000 +0900" stop="20261221103000 +0900" channel="C01583.tving">
-    <title lang="ko">김진의 돌직구 쇼</title>
+  <programme start="20261222011000 +0900" stop="20261222023000 +0900" channel="C01582.tving">
+    <title lang="ko">신의 구슬 (6회)</title>
   </programme>
-  <programme start="20261221103000 +0900" stop="20261221120000 +0900" channel="C01583.tving">
-    <title lang="ko">개와 늑대의 시간 2 (47회)</title>
+  <programme start="20261222023000 +0900" stop="20261222035000 +0900" channel="C01582.tving">
+    <title lang="ko">아는 형님 (556회)</title>
   </programme>
-  <programme start="20261221120000 +0900" stop="20261221132000 +0900" channel="C01583.tving">
-    <title lang="ko">뉴스A LIVE</title>
+  <programme start="20261222035000 +0900" stop="20261222050000 +0900" channel="C01582.tving">
+    <title lang="ko">JTBC 스페셜 다큐멘터리 (4178회)</title>
   </programme>
-  <programme start="20261221132000 +0900" stop="20261221142000 +0900" channel="C01583.tving">
-    <title lang="ko">특별기획 세월에 빼앗긴 풍성함 중년의 봄을 되찾아라</title>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="C01582.tving">
+    <title lang="ko">입만 살았네 (39회)</title>
   </programme>
-  <programme start="20261221142000 +0900" stop="20261221145000 +0900" channel="C01583.tving">
-    <title lang="ko">뽀롱뽀롱 뽀로로 시즌9 (8회)</title>
+  <programme start="20261222060000 +0900" stop="20261222070000 +0900" channel="C01582.tving">
+    <title lang="ko">지킬박사와 가이드 (212회)</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222073000 +0900" channel="C01582.tving">
+    <title lang="ko">엄마 까투리6 (7회)</title>
   </programme>
   <programme start="20261221145000 +0900" stop="20261221155000 +0900" channel="C01583.tving">
     <title lang="ko">로드맨 (1회)</title>
@@ -501,14 +453,29 @@
   <programme start="20261222001000 +0900" stop="20261222012000 +0900" channel="C01583.tving">
     <title lang="ko">채널A 화요드라마 키드냅게임 (11회)</title>
   </programme>
-  <programme start="20261221081500 +0900" stop="20261221100600 +0900" channel="C15741.tving">
-    <title lang="ko">[아일릿X장윤정]냉장고를 부탁해 since 2014 (102회)</title>
+  <programme start="20261222012000 +0900" stop="20261222023000 +0900" channel="C01583.tving">
+    <title lang="ko">채널A 스페셜 상어 고속도로 시즌1 (1회)</title>
   </programme>
-  <programme start="20261221100600 +0900" stop="20261221113000 +0900" channel="C15741.tving">
-    <title lang="ko">[안보현X이성민]신의 구슬 (6회)</title>
+  <programme start="20261222023000 +0900" stop="20261222031000 +0900" channel="C01583.tving">
+    <title lang="ko">채널A 스페셜 뉴스멘터리 전쟁과 사람 (250회)</title>
   </programme>
-  <programme start="20261221113000 +0900" stop="20261221131900 +0900" channel="C15741.tving">
-    <title lang="ko">[아일릿X장윤정]냉장고를 부탁해 since 2014 (102회)</title>
+  <programme start="20261222031000 +0900" stop="20261222035000 +0900" channel="C01583.tving">
+    <title lang="ko">채널A 스페셜 메디컬 인사이트 (106회)</title>
+  </programme>
+  <programme start="20261222035000 +0900" stop="20261222040000 +0900" channel="C01583.tving">
+    <title lang="ko">채널A 화재 대응 방송</title>
+  </programme>
+  <programme start="20261222040000 +0900" stop="20261222050000 +0900" channel="C01583.tving">
+    <title lang="ko">채널A 스페셜 바다의 비밀 시즌1 (6회)</title>
+  </programme>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="C01583.tving">
+    <title lang="ko">건강한 식당 (41회)</title>
+  </programme>
+  <programme start="20261222060000 +0900" stop="20261222065000 +0900" channel="C01583.tving">
+    <title lang="ko">스타건강랭킹 넘버원 (73회)</title>
+  </programme>
+  <programme start="20261222065000 +0900" stop="20261222073000 +0900" channel="C01583.tving">
+    <title lang="ko">아름다운 건강수업 The 바디 지니어스 (1회)</title>
   </programme>
   <programme start="20261221131900 +0900" stop="20261221151000 +0900" channel="C15741.tving">
     <title lang="ko">[카리나X윈터]냉장고를 부탁해 since 2014 (78회)</title>
@@ -531,20 +498,20 @@
   <programme start="20261221234900 +0900" stop="20261222013500 +0900" channel="C15741.tving">
     <title lang="ko">[아일릿X장윤정]냉장고를 부탁해 since 2014 (102회)</title>
   </programme>
-  <programme start="20261221073500 +0900" stop="20261221091200 +0900" channel="C22041.tving">
-    <title lang="ko">[보이스피싱의 세계] 세계 다크투어 (23회)</title>
+  <programme start="20261222013500 +0900" stop="20261222032200 +0900" channel="C15741.tving">
+    <title lang="ko">[윤남노X박은영]아는 형님 (556회)</title>
   </programme>
-  <programme start="20261221091200 +0900" stop="20261221105900 +0900" channel="C22041.tving">
-    <title lang="ko">한문철의 블랙박스 리뷰 (198회)</title>
+  <programme start="20261222032200 +0900" stop="20261222044000 +0900" channel="C15741.tving">
+    <title lang="ko">[연속방송]신의 구슬 (5회)</title>
   </programme>
-  <programme start="20261221105900 +0900" stop="20261221121600 +0900" channel="C22041.tving">
-    <title lang="ko">이혼숙려캠프 (112회)</title>
+  <programme start="20261222044000 +0900" stop="20261222060000 +0900" channel="C15741.tving">
+    <title lang="ko">[안보현X이성민]신의 구슬 (6회)</title>
   </programme>
-  <programme start="20261221121600 +0900" stop="20261221132800 +0900" channel="C22041.tving">
-    <title lang="ko">할명수 (52회)</title>
+  <programme start="20261222060000 +0900" stop="20261222065000 +0900" channel="C15741.tving">
+    <title lang="ko">[전청조]악인취재기 (1회)</title>
   </programme>
-  <programme start="20261221132800 +0900" stop="20261221144600 +0900" channel="C22041.tving">
-    <title lang="ko">[M&amp;A 전문가 이제훈] 협상의 기술 (6회)</title>
+  <programme start="20261222065000 +0900" stop="20261222081000 +0900" channel="C15741.tving">
+    <title lang="ko">[안보현X이성민] 신의 구슬 (6회)</title>
   </programme>
   <programme start="20261221144600 +0900" stop="20261221160700 +0900" channel="C22041.tving">
     <title lang="ko">[M&amp;A 전문가 이제훈] 협상의 기술 (7회)</title>
@@ -570,14 +537,17 @@
   <programme start="20261222005800 +0900" stop="20261222024200 +0900" channel="C22041.tving">
     <title lang="ko">한문철의 블랙박스 리뷰 (198회)</title>
   </programme>
-  <programme start="20261221083000 +0900" stop="20261221100000 +0900" channel="C00585.tving">
-    <title lang="ko">화요일은 밤이 좋아 (101회)</title>
+  <programme start="20261222024200 +0900" stop="20261222031700 +0900" channel="C22041.tving">
+    <title lang="ko">26학번 지원이요 (14회)</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221123000 +0900" channel="C00585.tving">
-    <title lang="ko">미스터트롯4 (1회)</title>
+  <programme start="20261222031700 +0900" stop="20261222043700 +0900" channel="C22041.tving">
+    <title lang="ko">[영화의 황금기를 찾아서] 방구석 1열 (53회)</title>
   </programme>
-  <programme start="20261221123000 +0900" stop="20261221143000 +0900" channel="C00585.tving">
-    <title lang="ko">금타는 금요일 (1회)</title>
+  <programme start="20261222043700 +0900" stop="20261222060000 +0900" channel="C22041.tving">
+    <title lang="ko">[영화의 황금기를 찾아서] 방구석 1열 (54회)</title>
+  </programme>
+  <programme start="20261222060000 +0900" stop="20261222073000 +0900" channel="C22041.tving">
+    <title lang="ko">[한국의 위대한 리더] 강연배틀쇼 사기꾼들 명강의 몰아보기 (8회)</title>
   </programme>
   <programme start="20261221143000 +0900" stop="20261221160000 +0900" channel="C00585.tving">
     <title lang="ko">미스터트롯2 : 새로운 전설의 시작 (1회)</title>
@@ -600,14 +570,23 @@
   <programme start="20261222002000 +0900" stop="20261222014000 +0900" channel="C00585.tving">
     <title lang="ko">[월화미니시리즈] 다음생은 없으니까 (11회)</title>
   </programme>
-  <programme start="20261221083000 +0900" stop="20261221101500 +0900" channel="C01141.tving">
-    <title lang="ko">벌거벗은 세계사 (34회)</title>
+  <programme start="20261222014000 +0900" stop="20261222030000 +0900" channel="C00585.tving">
+    <title lang="ko">[월화미니시리즈] 다음생은 없으니까 (12회)</title>
   </programme>
-  <programme start="20261221101500 +0900" stop="20261221121000 +0900" channel="C01141.tving">
-    <title lang="ko">무쇠소녀단3 (4회)</title>
+  <programme start="20261222030000 +0900" stop="20261222040000 +0900" channel="C00585.tving">
+    <title lang="ko">이것은 실화다 스페셜 에디션 (29회)</title>
   </programme>
-  <programme start="20261221121000 +0900" stop="20261221140000 +0900" channel="C01141.tving">
-    <title lang="ko">그냥사람친구 (4회)</title>
+  <programme start="20261222040000 +0900" stop="20261222050000 +0900" channel="C00585.tving">
+    <title lang="ko">이것은 실화다 스페셜 에디션 (30회)</title>
+  </programme>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="C00585.tving">
+    <title lang="ko">거인의 어깨 (12회)</title>
+  </programme>
+  <programme start="20261222060000 +0900" stop="20261222070000 +0900" channel="C00585.tving">
+    <title lang="ko">식객 허영만의 백반기행 (350회)</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222083000 +0900" channel="C00585.tving">
+    <title lang="ko">대학가요제 (1회)</title>
   </programme>
   <programme start="20261221140000 +0900" stop="20261221155500 +0900" channel="C01141.tving">
     <title lang="ko">무쇠소녀단3 (4회)</title>
@@ -630,17 +609,20 @@
   <programme start="20261222001000 +0900" stop="20261222013000 +0900" channel="C01141.tving">
     <title lang="ko">프리한19 (253회)</title>
   </programme>
-  <programme start="20261221083000 +0900" stop="20261221094500 +0900" channel="C01143.tving">
-    <title lang="ko">기프트 (5회)</title>
+  <programme start="20261222013000 +0900" stop="20261222031000 +0900" channel="C01141.tving">
+    <title lang="ko">형따라 마야로 : 아홉 개의 열쇠 (1회)</title>
   </programme>
-  <programme start="20261221094500 +0900" stop="20261221111000 +0900" channel="C01143.tving">
-    <title lang="ko">기프트 (6회)</title>
+  <programme start="20261222031000 +0900" stop="20261222045000 +0900" channel="C01141.tving">
+    <title lang="ko">형따라 마야로 : 아홉 개의 열쇠 (2회)</title>
   </programme>
-  <programme start="20261221111000 +0900" stop="20261221123000 +0900" channel="C01143.tving">
-    <title lang="ko">두번째 시그널 (4회)</title>
+  <programme start="20261222045000 +0900" stop="20261222055000 +0900" channel="C01141.tving">
+    <title lang="ko">프리한19 (106회)</title>
   </programme>
-  <programme start="20261221123000 +0900" stop="20261221140000 +0900" channel="C01143.tving">
-    <title lang="ko">두번째 시그널 (5회)</title>
+  <programme start="20261222055000 +0900" stop="20261222065000 +0900" channel="C01141.tving">
+    <title lang="ko">프리한19 (107회)</title>
+  </programme>
+  <programme start="20261222065000 +0900" stop="20261222081000 +0900" channel="C01141.tving">
+    <title lang="ko">프리한19 (92회)</title>
   </programme>
   <programme start="20261221140000 +0900" stop="20261221151500 +0900" channel="C01143.tving">
     <title lang="ko">내일 그대와 (1회)</title>
@@ -669,20 +651,17 @@
   <programme start="20261222005000 +0900" stop="20261222022000 +0900" channel="C01143.tving">
     <title lang="ko">기프트 (5회)</title>
   </programme>
-  <programme start="20261221080000 +0900" stop="20261221090500 +0900" channel="C51258.tving">
-    <title lang="ko">70억의 선택 (217회)</title>
-  </programme>
-  <programme start="20261221090500 +0900" stop="20261221100500 +0900" channel="C51258.tving">
-    <title lang="ko">슈퍼푸드의 힘 (244회)</title>
-  </programme>
-  <programme start="20261221100500 +0900" stop="20261221110000 +0900" channel="C51258.tving">
-    <title lang="ko">이호선 상담소 : 호랑이 쌤의 1:1 밀착 솔루션!</title>
-  </programme>
-  <programme start="20261221110000 +0900" stop="20261221123500 +0900" channel="C51258.tving">
-    <title lang="ko">보검 매직컬2 (4회)</title>
-  </programme>
-  <programme start="20261221123500 +0900" stop="20261221141000 +0900" channel="C51258.tving">
+  <programme start="20261222022000 +0900" stop="20261222034000 +0900" channel="C01143.tving">
     <title lang="ko">기프트 (6회)</title>
+  </programme>
+  <programme start="20261222034000 +0900" stop="20261222045000 +0900" channel="C01143.tving">
+    <title lang="ko">계룡선녀전 (6회)</title>
+  </programme>
+  <programme start="20261222045000 +0900" stop="20261222060000 +0900" channel="C01143.tving">
+    <title lang="ko">계룡선녀전 (7회)</title>
+  </programme>
+  <programme start="20261222060000 +0900" stop="20261222072000 +0900" channel="C01143.tving">
+    <title lang="ko">오 마이 베이비 (13회)</title>
   </programme>
   <programme start="20261221141000 +0900" stop="20261221162500 +0900" channel="C51258.tving">
     <title lang="ko">유 퀴즈 온 더 블럭 (373회)</title>
@@ -705,17 +684,17 @@
   <programme start="20261222004000 +0900" stop="20261222021000 +0900" channel="C51258.tving">
     <title lang="ko">로맨스는 별책부록 (9회)</title>
   </programme>
-  <programme start="20261221083000 +0900" stop="20261221093000 +0900" channel="C17141.tving">
-    <title lang="ko">[김창옥] 고두심이 좋아서 (32회)</title>
+  <programme start="20261222021000 +0900" stop="20261222033000 +0900" channel="C51258.tving">
+    <title lang="ko">로맨스는 별책부록 (10회)</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221110000 +0900" channel="C17141.tving">
-    <title lang="ko">[김상혁X조준현] 신랑수업 2 (34회)</title>
+  <programme start="20261222033000 +0900" stop="20261222045000 +0900" channel="C51258.tving">
+    <title lang="ko">로맨스는 별책부록 (11회)</title>
   </programme>
-  <programme start="20261221110000 +0900" stop="20261221123000 +0900" channel="C17141.tving">
-    <title lang="ko">[입시 성공법] 티처스3: 재수전쟁 (9회)</title>
+  <programme start="20261222045000 +0900" stop="20261222070000 +0900" channel="C51258.tving">
+    <title lang="ko">무쇠소녀단2 (9회)</title>
   </programme>
-  <programme start="20261221123000 +0900" stop="20261221135000 +0900" channel="C17141.tving">
-    <title lang="ko">[연말 도파민] 탐정들의 영업비밀 스페셜 (50회)</title>
+  <programme start="20261222070000 +0900" stop="20261222080000 +0900" channel="C51258.tving">
+    <title lang="ko">블랙이글스 : BECOMING (1회)</title>
   </programme>
   <programme start="20261221135000 +0900" stop="20261221151000 +0900" channel="C17141.tving">
     <title lang="ko">[역대급 반전] 탐정들의 영업비밀 스페셜 (51회)</title>
@@ -744,26 +723,29 @@
   <programme start="20261222000000 +0900" stop="20261222021000 +0900" channel="C17141.tving">
     <title lang="ko">[방금 놓친] 탐정들의 영업비밀 (142회)</title>
   </programme>
-  <programme start="20261221081000 +0900" stop="20261221093000 +0900" channel="C00579.tving">
-    <title lang="ko">MUSIC X CURATION 아티스트 모음ZIP (14회)</title>
+  <programme start="20261222021000 +0900" stop="20261222030000 +0900" channel="C17141.tving">
+    <title lang="ko">신랑수업 2 장가특집 (23회)</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221102000 +0900" channel="C00579.tving">
-    <title lang="ko">수석연구회 (10회)</title>
+  <programme start="20261222030000 +0900" stop="20261222033000 +0900" channel="C17141.tving">
+    <title lang="ko">채널A 스페셜 30분간의 세계 여행 (1회)</title>
   </programme>
-  <programme start="20261221102000 +0900" stop="20261221111000 +0900" channel="C00579.tving">
-    <title lang="ko">라꼰즈 (21회)</title>
+  <programme start="20261222033000 +0900" stop="20261222040000 +0900" channel="C17141.tving">
+    <title lang="ko">채널A 스페셜 다큐S프라임 (334회)</title>
   </programme>
-  <programme start="20261221111000 +0900" stop="20261221120000 +0900" channel="C00579.tving">
-    <title lang="ko">MY FIRST MAMA 2026 (2회)</title>
+  <programme start="20261222040000 +0900" stop="20261222045000 +0900" channel="C17141.tving">
+    <title lang="ko">채널A 스페셜 미스터리 팩트체크 시즌5 (17회)</title>
   </programme>
-  <programme start="20261221120000 +0900" stop="20261221130000 +0900" channel="C00579.tving">
-    <title lang="ko">MY FIRST MAMA 2026 (3회)</title>
+  <programme start="20261222045000 +0900" stop="20261222053000 +0900" channel="C17141.tving">
+    <title lang="ko">채널A 스페셜 30분간의 세계 여행 (2회)</title>
   </programme>
-  <programme start="20261221130000 +0900" stop="20261221134000 +0900" channel="C00579.tving">
-    <title lang="ko">조현아의 평범한 목요일 밤 (78회)</title>
+  <programme start="20261222053000 +0900" stop="20261222063000 +0900" channel="C17141.tving">
+    <title lang="ko">생존의 단서 블랙박스 (42회)</title>
   </programme>
-  <programme start="20261221134000 +0900" stop="20261221150000 +0900" channel="C00579.tving">
-    <title lang="ko">IDOL'S TABLE (11회)</title>
+  <programme start="20261222063000 +0900" stop="20261222070000 +0900" channel="C17141.tving">
+    <title lang="ko">브랜딩 코리아 (22회)</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222083000 +0900" channel="C17141.tving">
+    <title lang="ko">[매형의 비밀] 탐정들의 영업비밀 (139회)</title>
   </programme>
   <programme start="20261221150000 +0900" stop="20261221164000 +0900" channel="C00579.tving">
     <title lang="ko">뿅뿅 지구오락실 - MZ세대 게임 모음.Zip (6회)</title>
@@ -792,26 +774,20 @@
   <programme start="20261222001000 +0900" stop="20261222015000 +0900" channel="C00579.tving">
     <title lang="ko">퍼펙트 글로우 (6회)</title>
   </programme>
-  <programme start="20261221080000 +0900" stop="20261221092000 +0900" channel="C00708.tving">
-    <title lang="ko">아침 &amp; 매일경제</title>
+  <programme start="20261222015000 +0900" stop="20261222024000 +0900" channel="C00579.tving">
+    <title lang="ko">블러드 다이어리 (6회)</title>
   </programme>
-  <programme start="20261221092000 +0900" stop="20261221093000 +0900" channel="C00708.tving">
-    <title lang="ko">전국네트워크뉴스</title>
+  <programme start="20261222024000 +0900" stop="20261222034000 +0900" channel="C00579.tving">
+    <title lang="ko">Music Express (1736회)</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221103000 +0900" channel="C00708.tving">
-    <title lang="ko">해피라이프 Make Better Next (62회)</title>
+  <programme start="20261222034000 +0900" stop="20261222051000 +0900" channel="C00579.tving">
+    <title lang="ko">응답하라 하이스쿨 (7회)</title>
   </programme>
-  <programme start="20261221103000 +0900" stop="20261221113000 +0900" channel="C00708.tving">
-    <title lang="ko">보부상 (57회)</title>
+  <programme start="20261222051000 +0900" stop="20261222064000 +0900" channel="C00579.tving">
+    <title lang="ko">너의 목소리가 보여 10 (1회)</title>
   </programme>
-  <programme start="20261221113000 +0900" stop="20261221120000 +0900" channel="C00708.tving">
-    <title lang="ko">AI 역사의 라이벌 조선 편 (8회)</title>
-  </programme>
-  <programme start="20261221120000 +0900" stop="20261221131000 +0900" channel="C00708.tving">
-    <title lang="ko">특종세상 (766회)</title>
-  </programme>
-  <programme start="20261221131000 +0900" stop="20261221145000 +0900" channel="C00708.tving">
-    <title lang="ko">속풀이쇼 동치미 (726회)</title>
+  <programme start="20261222064000 +0900" stop="20261222074000 +0900" channel="C00579.tving">
+    <title lang="ko">M morning (4090회)</title>
   </programme>
   <programme start="20261221145000 +0900" stop="20261221160000 +0900" channel="C00708.tving">
     <title lang="ko">전설의 사내 (20회)</title>
@@ -840,20 +816,23 @@
   <programme start="20261222004000 +0900" stop="20261222014000 +0900" channel="C00708.tving">
     <title lang="ko">소나무 (785회)</title>
   </programme>
-  <programme start="20261221084000 +0900" stop="20261221100000 +0900" channel="C00544.tving">
-    <title lang="ko">술맛 나는 여행 '주유천하2' (8회)</title>
+  <programme start="20261222014000 +0900" stop="20261222024000 +0900" channel="C00708.tving">
+    <title lang="ko">[MBN 스페셜 다큐]맛의 세계 (1회)</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221110000 +0900" channel="C00544.tving">
-    <title lang="ko">꿈속의 당신처럼 (26회)</title>
+  <programme start="20261222024000 +0900" stop="20261222034000 +0900" channel="C00708.tving">
+    <title lang="ko">[MBN 스페셜 다큐]맛의 세계 (2회)</title>
   </programme>
-  <programme start="20261221110000 +0900" stop="20261221121000 +0900" channel="C00544.tving">
-    <title lang="ko">꿈속의 당신처럼 (27회)</title>
+  <programme start="20261222034000 +0900" stop="20261222050000 +0900" channel="C00708.tving">
+    <title lang="ko">태권보이 스페셜 (2회)</title>
   </programme>
-  <programme start="20261221121000 +0900" stop="20261221131000 +0900" channel="C00544.tving">
-    <title lang="ko">우리들의 1999 (28회)</title>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="C00708.tving">
+    <title lang="ko">임성훈의 스타 유전자 X파일 (89회)</title>
   </programme>
-  <programme start="20261221131000 +0900" stop="20261221141000 +0900" channel="C00544.tving">
-    <title lang="ko">장상사 (11회)</title>
+  <programme start="20261222060000 +0900" stop="20261222070000 +0900" channel="C00708.tving">
+    <title lang="ko">메디컬 리포트 완벽한 몸 (11회)</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222080000 +0900" channel="C00708.tving">
+    <title lang="ko">굿모닝 MBN</title>
   </programme>
   <programme start="20261221141000 +0900" stop="20261221151000 +0900" channel="C00544.tving">
     <title lang="ko">장상사 (12회)</title>
@@ -891,20 +870,23 @@
   <programme start="20261222005000 +0900" stop="20261222020000 +0900" channel="C00544.tving">
     <title lang="ko">70억의 선택 (118회)</title>
   </programme>
-  <programme start="20261221085100 +0900" stop="20261221095600 +0900" channel="C17341.tving">
-    <title lang="ko">걸어서 세계속으로 (657회)</title>
+  <programme start="20261222020000 +0900" stop="20261222030000 +0900" channel="C00544.tving">
+    <title lang="ko">차이나 인더스트리 (6회)</title>
   </programme>
-  <programme start="20261221095600 +0900" stop="20261221111700 +0900" channel="C17341.tving">
-    <title lang="ko">결이 다른 전쟁사 (5회)</title>
+  <programme start="20261222030000 +0900" stop="20261222040000 +0900" channel="C00544.tving">
+    <title lang="ko">차이나 인더스트리 (7회)</title>
   </programme>
-  <programme start="20261221111700 +0900" stop="20261221121700 +0900" channel="C17341.tving">
-    <title lang="ko">걸어서 세계속으로 (658회)</title>
+  <programme start="20261222040000 +0900" stop="20261222050000 +0900" channel="C00544.tving">
+    <title lang="ko">해성 여자기성전 (19회)</title>
   </programme>
-  <programme start="20261221121700 +0900" stop="20261221132400 +0900" channel="C17341.tving">
-    <title lang="ko">다시 찾은 봄날</title>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="C00544.tving">
+    <title lang="ko">해성 여자기성전 (20회)</title>
   </programme>
-  <programme start="20261221132400 +0900" stop="20261221142600 +0900" channel="C17341.tving">
-    <title lang="ko">걸어서 세계속으로 (657회)</title>
+  <programme start="20261222060000 +0900" stop="20261222065000 +0900" channel="C00544.tving">
+    <title lang="ko">해성 여자기성전 (21회)</title>
+  </programme>
+  <programme start="20261222065000 +0900" stop="20261222075000 +0900" channel="C00544.tving">
+    <title lang="ko">위클리 차이나우 (269회)</title>
   </programme>
   <programme start="20261221142600 +0900" stop="20261221153100 +0900" channel="C17341.tving">
     <title lang="ko">걸어서 세계속으로 (659회)</title>
@@ -936,17 +918,26 @@
   <programme start="20261222001100 +0900" stop="20261222010500 +0900" channel="C17341.tving">
     <title lang="ko">X파일: 전설의 괴수들 (8회)</title>
   </programme>
-  <programme start="20261221081500 +0900" stop="20261221093000 +0900" channel="C01723.tving">
-    <title lang="ko">라이브 투데이</title>
+  <programme start="20261222010500 +0900" stop="20261222020000 +0900" channel="C17341.tving">
+    <title lang="ko">최강의 검: 더 마스터5 (27회)</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221113000 +0900" channel="C01723.tving">
-    <title lang="ko">뉴스포커스</title>
+  <programme start="20261222020000 +0900" stop="20261222030000 +0900" channel="C17341.tving">
+    <title lang="ko">최강의 검: 더 마스터5 (28회)</title>
   </programme>
-  <programme start="20261221113000 +0900" stop="20261221133000 +0900" channel="C01723.tving">
-    <title lang="ko">뉴스센터</title>
+  <programme start="20261222030000 +0900" stop="20261222040000 +0900" channel="C17341.tving">
+    <title lang="ko">[히스토리 다큐 인사이드] 충격 현장: 미스터리 X (7회)</title>
   </programme>
-  <programme start="20261221133000 +0900" stop="20261221150000 +0900" channel="C01723.tving">
-    <title lang="ko">뉴스 현장</title>
+  <programme start="20261222040000 +0900" stop="20261222050000 +0900" channel="C17341.tving">
+    <title lang="ko">[히스토리 다큐 인사이드] X파일: 전설의 괴수들 (한국어 더빙) (5회)</title>
+  </programme>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="C17341.tving">
+    <title lang="ko">[히스토리 다큐 인사이드] X파일: 전설의 괴수들 (한국어 더빙) (6회)</title>
+  </programme>
+  <programme start="20261222060000 +0900" stop="20261222070000 +0900" channel="C17341.tving">
+    <title lang="ko">침묵의 함대 (4회)</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222080000 +0900" channel="C17341.tving">
+    <title lang="ko">미국을 만든 기업들: 더 머신 (7회)</title>
   </programme>
   <programme start="20261221150000 +0900" stop="20261221162500 +0900" channel="C01723.tving">
     <title lang="ko">뉴스 1번지</title>
@@ -972,14 +963,29 @@
   <programme start="20261222005500 +0900" stop="20261222014000 +0900" channel="C01723.tving">
     <title lang="ko">뉴스 01</title>
   </programme>
-  <programme start="20261221075000 +0900" stop="20261221094000 +0900" channel="C00593.tving">
-    <title lang="ko">뉴스UP</title>
+  <programme start="20261222014000 +0900" stop="20261222015000 +0900" channel="C01723.tving">
+    <title lang="ko">스포츠 와이드</title>
   </programme>
-  <programme start="20261221094000 +0900" stop="20261221114000 +0900" channel="C00593.tving">
-    <title lang="ko">뉴스퀘어 10AM</title>
+  <programme start="20261222015000 +0900" stop="20261222023000 +0900" channel="C01723.tving">
+    <title lang="ko">뉴스 02</title>
   </programme>
-  <programme start="20261221114000 +0900" stop="20261221135000 +0900" channel="C00593.tving">
-    <title lang="ko">뉴스NOW</title>
+  <programme start="20261222023000 +0900" stop="20261222030000 +0900" channel="C01723.tving">
+    <title lang="ko">투나잇 이슈</title>
+  </programme>
+  <programme start="20261222030000 +0900" stop="20261222034000 +0900" channel="C01723.tving">
+    <title lang="ko">뉴스 03</title>
+  </programme>
+  <programme start="20261222034000 +0900" stop="20261222042000 +0900" channel="C01723.tving">
+    <title lang="ko">뉴스 04</title>
+  </programme>
+  <programme start="20261222042000 +0900" stop="20261222044500 +0900" channel="C01723.tving">
+    <title lang="ko">뉴스오늘</title>
+  </programme>
+  <programme start="20261222044500 +0900" stop="20261222054500 +0900" channel="C01723.tving">
+    <title lang="ko">뉴스오늘</title>
+  </programme>
+  <programme start="20261222054500 +0900" stop="20261222071500 +0900" channel="C01723.tving">
+    <title lang="ko">출발 600</title>
   </programme>
   <programme start="20261221135000 +0900" stop="20261221155000 +0900" channel="C00593.tving">
     <title lang="ko">뉴스퀘어 2PM</title>
@@ -1002,17 +1008,26 @@
   <programme start="20261222005000 +0900" stop="20261222015000 +0900" channel="C00593.tving">
     <title lang="ko">YTN 24</title>
   </programme>
-  <programme start="20261221080000 +0900" stop="20261221095000 +0900" channel="C17142.tving">
-    <title lang="ko">알토란 (262회)</title>
+  <programme start="20261222015000 +0900" stop="20261222025000 +0900" channel="C00593.tving">
+    <title lang="ko">YTN 24</title>
   </programme>
-  <programme start="20261221095000 +0900" stop="20261221111000 +0900" channel="C17142.tving">
-    <title lang="ko">김주하의 데이앤나잇 (24회)</title>
+  <programme start="20261222025000 +0900" stop="20261222032000 +0900" channel="C00593.tving">
+    <title lang="ko">YTN 24</title>
   </programme>
-  <programme start="20261221111000 +0900" stop="20261221123000 +0900" channel="C17142.tving">
-    <title lang="ko">전설의 사내 (20회)</title>
+  <programme start="20261222032000 +0900" stop="20261222035000 +0900" channel="C00593.tving">
+    <title lang="ko">사이언스 투데이</title>
   </programme>
-  <programme start="20261221123000 +0900" stop="20261221145000 +0900" channel="C17142.tving">
-    <title lang="ko">현역가왕 갈라쇼 (2회)</title>
+  <programme start="20261222035000 +0900" stop="20261222045000 +0900" channel="C00593.tving">
+    <title lang="ko">뉴스퀘어 4AM</title>
+  </programme>
+  <programme start="20261222045000 +0900" stop="20261222055000 +0900" channel="C00593.tving">
+    <title lang="ko">뉴스START</title>
+  </programme>
+  <programme start="20261222055000 +0900" stop="20261222065000 +0900" channel="C00593.tving">
+    <title lang="ko">뉴스START</title>
+  </programme>
+  <programme start="20261222065000 +0900" stop="20261222075000 +0900" channel="C00593.tving">
+    <title lang="ko">뉴스START</title>
   </programme>
   <programme start="20261221145000 +0900" stop="20261221164000 +0900" channel="C17142.tving">
     <title lang="ko">고딩엄빠 2 (6회)</title>
@@ -1035,20 +1050,17 @@
   <programme start="20261222002000 +0900" stop="20261222015000 +0900" channel="C17142.tving">
     <title lang="ko">신들의 사생활 :그리스 로마 신화2 (11회)</title>
   </programme>
-  <programme start="20261221083000 +0900" stop="20261221090500 +0900" channel="814763.naver">
-    <title lang="ko">욕망의 덫</title>
+  <programme start="20261222015000 +0900" stop="20261222031000 +0900" channel="C17142.tving">
+    <title lang="ko">보스의 노골적 취향 (11회)</title>
   </programme>
-  <programme start="20261221090500 +0900" stop="20261221095500 +0900" channel="814763.naver">
-    <title lang="ko">욕망의 덫</title>
+  <programme start="20261222031000 +0900" stop="20261222041000 +0900" channel="C17142.tving">
+    <title lang="ko">MBN플러스 스페셜 &lt;오티와 리처드의 남아프리카 대모험&gt; (2회)</title>
   </programme>
-  <programme start="20261221095500 +0900" stop="20261221112000 +0900" channel="814763.naver">
-    <title lang="ko">사랑이 온다</title>
+  <programme start="20261222041000 +0900" stop="20261222055000 +0900" channel="C17142.tving">
+    <title lang="ko">언포게터블 듀엣 2 (7회)</title>
   </programme>
-  <programme start="20261221112000 +0900" stop="20261221124500 +0900" channel="814763.naver">
-    <title lang="ko">사랑이 온다</title>
-  </programme>
-  <programme start="20261221124500 +0900" stop="20261221140000 +0900" channel="814763.naver">
-    <title lang="ko">살림하는 남자들 2</title>
+  <programme start="20261222055000 +0900" stop="20261222073000 +0900" channel="C17142.tving">
+    <title lang="ko">속풀이쇼 동치미 (731회)</title>
   </programme>
   <programme start="20261221140000 +0900" stop="20261221152000 +0900" channel="814763.naver">
     <title lang="ko">옥탑방의 문제아들</title>
@@ -1077,17 +1089,26 @@
   <programme start="20261222002000 +0900" stop="20261222013000 +0900" channel="814763.naver">
     <title lang="ko">차트를 달리는 남자</title>
   </programme>
-  <programme start="20261221090000 +0900" stop="20261221101500 +0900" channel="814811.naver">
-    <title lang="ko">살림하는 남자들 2</title>
+  <programme start="20261222013000 +0900" stop="20261222025000 +0900" channel="814763.naver">
+    <title lang="ko">1박 2일 시즌4</title>
   </programme>
-  <programme start="20261221101500 +0900" stop="20261221112500 +0900" channel="814811.naver">
+  <programme start="20261222025000 +0900" stop="20261222035000 +0900" channel="814763.naver">
     <title lang="ko">영화가 좋다</title>
   </programme>
-  <programme start="20261221112500 +0900" stop="20261221131000 +0900" channel="814811.naver">
-    <title lang="ko">계약결혼</title>
+  <programme start="20261222035000 +0900" stop="20261222050000 +0900" channel="814763.naver">
+    <title lang="ko">걸어서 세계속으로 트래블홀릭</title>
   </programme>
-  <programme start="20261221131000 +0900" stop="20261221143000 +0900" channel="814811.naver">
-    <title lang="ko">신상출시 편스토랑</title>
+  <programme start="20261222050000 +0900" stop="20261222053000 +0900" channel="814763.naver">
+    <title lang="ko">엄마가 미쳤어요</title>
+  </programme>
+  <programme start="20261222053000 +0900" stop="20261222061000 +0900" channel="814763.naver">
+    <title lang="ko">엄마가 미쳤어요</title>
+  </programme>
+  <programme start="20261222061000 +0900" stop="20261222064000 +0900" channel="814763.naver">
+    <title lang="ko">엄마가 미쳤어요</title>
+  </programme>
+  <programme start="20261222064000 +0900" stop="20261222072000 +0900" channel="814763.naver">
+    <title lang="ko">엄마가 미쳤어요</title>
   </programme>
   <programme start="20261221143000 +0900" stop="20261221154500 +0900" channel="814811.naver">
     <title lang="ko">차트를 달리는 남자</title>
@@ -1113,59 +1134,20 @@
   <programme start="20261221235500 +0900" stop="20261222014500 +0900" channel="814811.naver">
     <title lang="ko">계약결혼</title>
   </programme>
-  <programme start="20261221085500 +0900" stop="20261221092000 +0900" channel="815543.naver">
-    <title lang="ko">고동이네 분식집</title>
+  <programme start="20261222014500 +0900" stop="20261222025500 +0900" channel="814811.naver">
+    <title lang="ko">살림하는 남자들 2</title>
   </programme>
-  <programme start="20261221092000 +0900" stop="20261221095500 +0900" channel="815543.naver">
-    <title lang="ko">고동이네 분식집</title>
+  <programme start="20261222025500 +0900" stop="20261222035500 +0900" channel="814811.naver">
+    <title lang="ko">스모킹 건</title>
   </programme>
-  <programme start="20261221095500 +0900" stop="20261221101000 +0900" channel="815543.naver">
-    <title lang="ko">NEW 엉뚱발랄 콩순이와 친구들 파트1</title>
+  <programme start="20261222035500 +0900" stop="20261222050000 +0900" channel="814811.naver">
+    <title lang="ko">걸어서 세계속으로 트래블홀릭</title>
   </programme>
-  <programme start="20261221101000 +0900" stop="20261221102000 +0900" channel="815543.naver">
-    <title lang="ko">NEW 엉뚱발랄 콩순이와 친구들 파트1</title>
+  <programme start="20261222050000 +0900" stop="20261222062000 +0900" channel="814811.naver">
+    <title lang="ko">살림하는 남자들 2</title>
   </programme>
-  <programme start="20261221102000 +0900" stop="20261221103500 +0900" channel="815543.naver">
-    <title lang="ko">NEW 엉뚱발랄 콩순이와 친구들 파트1</title>
-  </programme>
-  <programme start="20261221103500 +0900" stop="20261221105000 +0900" channel="815543.naver">
-    <title lang="ko">NEW 엉뚱발랄 콩순이와 친구들 파트1</title>
-  </programme>
-  <programme start="20261221105000 +0900" stop="20261221112500 +0900" channel="815543.naver">
-    <title lang="ko">퍼피 구조대 시즌6</title>
-  </programme>
-  <programme start="20261221112500 +0900" stop="20261221115500 +0900" channel="815543.naver">
-    <title lang="ko">퍼피 구조대 시즌6</title>
-  </programme>
-  <programme start="20261221115500 +0900" stop="20261221122000 +0900" channel="815543.naver">
-    <title lang="ko">호빵맨</title>
-  </programme>
-  <programme start="20261221122000 +0900" stop="20261221125000 +0900" channel="815543.naver">
-    <title lang="ko">호빵맨</title>
-  </programme>
-  <programme start="20261221125000 +0900" stop="20261221131500 +0900" channel="815543.naver">
-    <title lang="ko">삼색&amp;리리 멍냥연구소</title>
-  </programme>
-  <programme start="20261221131500 +0900" stop="20261221132500 +0900" channel="815543.naver">
-    <title lang="ko">삼색&amp;리리 멍냥연구소</title>
-  </programme>
-  <programme start="20261221132500 +0900" stop="20261221133500 +0900" channel="815543.naver">
-    <title lang="ko">삼색&amp;리리 멍냥연구소</title>
-  </programme>
-  <programme start="20261221133500 +0900" stop="20261221135500 +0900" channel="815543.naver">
-    <title lang="ko">삼색&amp;리리 멍냥연구소</title>
-  </programme>
-  <programme start="20261221135500 +0900" stop="20261221141000 +0900" channel="815543.naver">
-    <title lang="ko">헬로카봇 17 용사2</title>
-  </programme>
-  <programme start="20261221141000 +0900" stop="20261221142500 +0900" channel="815543.naver">
-    <title lang="ko">헬로카봇 17 용사2</title>
-  </programme>
-  <programme start="20261221142500 +0900" stop="20261221143500 +0900" channel="815543.naver">
-    <title lang="ko">헬로카봇 17 용사2</title>
-  </programme>
-  <programme start="20261221143500 +0900" stop="20261221145000 +0900" channel="815543.naver">
-    <title lang="ko">헬로카봇 17 용사2</title>
+  <programme start="20261222062000 +0900" stop="20261222074000 +0900" channel="814811.naver">
+    <title lang="ko">옥탑방의 문제아들</title>
   </programme>
   <programme start="20261221145000 +0900" stop="20261221151000 +0900" channel="815543.naver">
     <title lang="ko">지구의 주인은 고양이다</title>
@@ -1260,17 +1242,41 @@
   <programme start="20261222005500 +0900" stop="20261222022500 +0900" channel="815543.naver">
     <title lang="ko">더 시즌즈-박재범의 드라이브</title>
   </programme>
-  <programme start="20261221090000 +0900" stop="20261221100000 +0900" channel="814942.naver">
-    <title lang="ko">한국인의 밥상</title>
+  <programme start="20261222022500 +0900" stop="20261222040500 +0900" channel="815543.naver">
+    <title lang="ko">슈퍼맨이 돌아왔다</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221110000 +0900" channel="814942.naver">
-    <title lang="ko">내고향스페셜 남도지오그래피</title>
+  <programme start="20261222040500 +0900" stop="20261222043000 +0900" channel="815543.naver">
+    <title lang="ko">베리베리 뮤우뮤우 뉴</title>
   </programme>
-  <programme start="20261221110000 +0900" stop="20261221120000 +0900" channel="814942.naver">
-    <title lang="ko">전국노래자랑</title>
+  <programme start="20261222043000 +0900" stop="20261222050000 +0900" channel="815543.naver">
+    <title lang="ko">베리베리 뮤우뮤우 뉴</title>
   </programme>
-  <programme start="20261221120000 +0900" stop="20261221135000 +0900" channel="814942.naver">
-    <title lang="ko">인간극장</title>
+  <programme start="20261222050000 +0900" stop="20261222051500 +0900" channel="815543.naver">
+    <title lang="ko">Why?</title>
+  </programme>
+  <programme start="20261222051500 +0900" stop="20261222053000 +0900" channel="815543.naver">
+    <title lang="ko">Why?</title>
+  </programme>
+  <programme start="20261222053000 +0900" stop="20261222054500 +0900" channel="815543.naver">
+    <title lang="ko">Why?</title>
+  </programme>
+  <programme start="20261222054500 +0900" stop="20261222060000 +0900" channel="815543.naver">
+    <title lang="ko">Why?</title>
+  </programme>
+  <programme start="20261222060000 +0900" stop="20261222061500 +0900" channel="815543.naver">
+    <title lang="ko">리틀히어로 제이</title>
+  </programme>
+  <programme start="20261222061500 +0900" stop="20261222063000 +0900" channel="815543.naver">
+    <title lang="ko">리틀히어로 제이</title>
+  </programme>
+  <programme start="20261222063000 +0900" stop="20261222064500 +0900" channel="815543.naver">
+    <title lang="ko">리틀히어로 제이</title>
+  </programme>
+  <programme start="20261222064500 +0900" stop="20261222070000 +0900" channel="815543.naver">
+    <title lang="ko">리틀히어로 제이</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222071500 +0900" channel="815543.naver">
+    <title lang="ko">슈크림 토끼 슈야</title>
   </programme>
   <programme start="20261221135000 +0900" stop="20261221150500 +0900" channel="814942.naver">
     <title lang="ko">인간극장</title>
@@ -1302,20 +1308,23 @@
   <programme start="20261222000000 +0900" stop="20261222010500 +0900" channel="814942.naver">
     <title lang="ko">스모킹 건</title>
   </programme>
-  <programme start="20261221084000 +0900" stop="20261221092000 +0900" channel="815555.naver">
-    <title lang="ko">엄마가 미쳤어요</title>
+  <programme start="20261222010500 +0900" stop="20261222020000 +0900" channel="814942.naver">
+    <title lang="ko">가요무대</title>
   </programme>
-  <programme start="20261221092000 +0900" stop="20261221111000 +0900" channel="815555.naver">
+  <programme start="20261222020000 +0900" stop="20261222030000 +0900" channel="814942.naver">
+    <title lang="ko">2TV 생생정보</title>
+  </programme>
+  <programme start="20261222030000 +0900" stop="20261222040000 +0900" channel="814942.naver">
+    <title lang="ko">걸어서 세계속으로</title>
+  </programme>
+  <programme start="20261222040000 +0900" stop="20261222050000 +0900" channel="814942.naver">
+    <title lang="ko">KBS네트워크특선 우리동네</title>
+  </programme>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="814942.naver">
+    <title lang="ko">대국민 토크쇼 안녕하세요</title>
+  </programme>
+  <programme start="20261222060000 +0900" stop="20261222074000 +0900" channel="814942.naver">
     <title lang="ko">인간극장</title>
-  </programme>
-  <programme start="20261221111000 +0900" stop="20261221122500 +0900" channel="815555.naver">
-    <title lang="ko">인간극장</title>
-  </programme>
-  <programme start="20261221122500 +0900" stop="20261221133500 +0900" channel="815555.naver">
-    <title lang="ko">부부클리닉 사랑과 전쟁</title>
-  </programme>
-  <programme start="20261221133500 +0900" stop="20261221145500 +0900" channel="815555.naver">
-    <title lang="ko">부부클리닉 사랑과 전쟁</title>
   </programme>
   <programme start="20261221145500 +0900" stop="20261221161000 +0900" channel="815555.naver">
     <title lang="ko">[명작 다시보기] 장밋빛 인생</title>
@@ -1353,44 +1362,59 @@
   <programme start="20261222000000 +0900" stop="20261222010500 +0900" channel="815555.naver">
     <title lang="ko">부부클리닉 사랑과 전쟁</title>
   </programme>
-  <programme start="20261221085400 +0900" stop="20261221101700 +0900" channel="814774.naver">
-    <title lang="ko">굿파트너 2</title>
+  <programme start="20261222010500 +0900" stop="20261222020500 +0900" channel="815555.naver">
+    <title lang="ko">걸어서 세계속으로 트래블홀릭</title>
   </programme>
-  <programme start="20261221101700 +0900" stop="20261221114200 +0900" channel="814774.naver">
-    <title lang="ko">굿파트너 2</title>
+  <programme start="20261222020500 +0900" stop="20261222031000 +0900" channel="815555.naver">
+    <title lang="ko">옥탑방의 문제아들</title>
   </programme>
-  <programme start="20261221114200 +0900" stop="20261221135300 +0900" channel="814774.naver">
+  <programme start="20261222031000 +0900" stop="20261222040500 +0900" channel="815555.naver">
+    <title lang="ko">한국인의 밥상</title>
+  </programme>
+  <programme start="20261222040500 +0900" stop="20261222050000 +0900" channel="815555.naver">
+    <title lang="ko">2TV 생생정보</title>
+  </programme>
+  <programme start="20261222050000 +0900" stop="20261222061000 +0900" channel="815555.naver">
+    <title lang="ko">산너머 남촌에는</title>
+  </programme>
+  <programme start="20261222061000 +0900" stop="20261222071500 +0900" channel="815555.naver">
+    <title lang="ko">용의 눈물</title>
+  </programme>
+  <programme start="20261221135400 +0900" stop="20261221160500 +0900" channel="814774.naver">
     <title lang="ko">미운 우리 새끼</title>
   </programme>
-  <programme start="20261221135300 +0900" stop="20261221154800 +0900" channel="814774.naver">
+  <programme start="20261221160500 +0900" stop="20261221173100 +0900" channel="814774.naver">
+    <title lang="ko">굿파트너 2</title>
+  </programme>
+  <programme start="20261221173100 +0900" stop="20261221185300 +0900" channel="814774.naver">
+    <title lang="ko">굿파트너 2</title>
+  </programme>
+  <programme start="20261221185300 +0900" stop="20261221204000 +0900" channel="814774.naver">
     <title lang="ko">무엇이든 해줄 지니 비서진</title>
   </programme>
-  <programme start="20261221154800 +0900" stop="20261221175800 +0900" channel="814774.naver">
-    <title lang="ko">미운 우리 새끼</title>
-  </programme>
-  <programme start="20261221175800 +0900" stop="20261221192000 +0900" channel="814774.naver">
-    <title lang="ko">굿파트너 2</title>
-  </programme>
-  <programme start="20261221192000 +0900" stop="20261221204000 +0900" channel="814774.naver">
-    <title lang="ko">굿파트너 2</title>
-  </programme>
-  <programme start="20261221204000 +0900" stop="20261221224600 +0900" channel="814774.naver">
+  <programme start="20261221204000 +0900" stop="20261221224400 +0900" channel="814774.naver">
     <title lang="ko">솔로라서2</title>
   </programme>
-  <programme start="20261221224600 +0900" stop="20261222005000 +0900" channel="814774.naver">
+  <programme start="20261221224400 +0900" stop="20261222004700 +0900" channel="814774.naver">
     <title lang="ko">솔로라서2</title>
   </programme>
-  <programme start="20261222005000 +0900" stop="20261222021000 +0900" channel="814774.naver">
+  <programme start="20261222004700 +0900" stop="20261222020700 +0900" channel="814774.naver">
     <title lang="ko">굿파트너 2</title>
   </programme>
-  <programme start="20261221085600 +0900" stop="20261221110500 +0900" channel="814799.naver">
-    <title lang="ko">미운 우리 새끼</title>
+  <programme start="20261222020700 +0900" stop="20261222032300 +0900" channel="814774.naver">
+    <title lang="ko">굿파트너 2</title>
   </programme>
-  <programme start="20261221110500 +0900" stop="20261221130200 +0900" channel="814799.naver">
-    <title lang="ko">런닝맨</title>
+  <programme start="20261222032300 +0900" stop="20261222040000 +0900" channel="814774.naver">
+    <title lang="ko">맨 인 블랙박스</title>
   </programme>
-  <programme start="20261221130200 +0900" stop="20261221145800 +0900" channel="814799.naver">
-    <title lang="ko">런닝맨</title>
+  <programme start="20261222040000 +0900" stop="20261222053000 +0900" channel="814774.naver">
+    <title lang="ko">솔로라서</title>
+  </programme>
+  <programme start="20261222053000 +0900" stop="20261222070000 +0900" channel="814774.naver">
+    <title lang="ko">TV 동물농장</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222080000 +0900" channel="814774.naver">
+    <title lang="ko">그레이 르네상스</title>
   </programme>
   <programme start="20261221145800 +0900" stop="20261221162300 +0900" channel="814799.naver">
     <title lang="ko">굿파트너 2</title>
@@ -1413,17 +1437,17 @@
   <programme start="20261222004700 +0900" stop="20261222024800 +0900" channel="814799.naver">
     <title lang="ko">미운 우리 새끼</title>
   </programme>
-  <programme start="20261221085800 +0900" stop="20261221101200 +0900" channel="10252080.naver">
-    <title lang="ko">김석훈의 어! 여기봐라 시즌2</title>
+  <programme start="20261222024800 +0900" stop="20261222040000 +0900" channel="814799.naver">
+    <title lang="ko">영재발굴단 더 사이언티스트</title>
   </programme>
-  <programme start="20261221101200 +0900" stop="20261221113400 +0900" channel="10252080.naver">
+  <programme start="20261222040000 +0900" stop="20261222054000 +0900" channel="814799.naver">
+    <title lang="ko">솔로라서</title>
+  </programme>
+  <programme start="20261222054000 +0900" stop="20261222065000 +0900" channel="814799.naver">
     <title lang="ko">생활의 달인</title>
   </programme>
-  <programme start="20261221113400 +0900" stop="20261221125500 +0900" channel="10252080.naver">
-    <title lang="ko">TV 동물농장</title>
-  </programme>
-  <programme start="20261221125500 +0900" stop="20261221141000 +0900" channel="10252080.naver">
-    <title lang="ko">모범택시 2</title>
+  <programme start="20261222065000 +0900" stop="20261222082000 +0900" channel="814799.naver">
+    <title lang="ko">영재발굴단 더 사이언티스트</title>
   </programme>
   <programme start="20261221141000 +0900" stop="20261221153300 +0900" channel="10252080.naver">
     <title lang="ko">모범택시 2</title>
@@ -1449,17 +1473,20 @@
   <programme start="20261221234600 +0900" stop="20261222011200 +0900" channel="10252080.naver">
     <title lang="ko">더 트롯 쇼</title>
   </programme>
-  <programme start="20261221081000 +0900" stop="20261221091000 +0900" channel="814879.naver">
-    <title lang="ko">SBS골프 아카데미 스페셜</title>
+  <programme start="20261222011200 +0900" stop="20261222030000 +0900" channel="10252080.naver">
+    <title lang="ko">더 트롯 쇼</title>
   </programme>
-  <programme start="20261221091000 +0900" stop="20261221100000 +0900" channel="814879.naver">
-    <title lang="ko">제2회 농협중앙회장배 농업인 파크골프 대회</title>
+  <programme start="20261222030000 +0900" stop="20261222040000 +0900" channel="10252080.naver">
+    <title lang="ko">더 트롯 연예뉴스</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221111000 +0900" channel="814879.naver">
-    <title lang="ko">필드 맞선</title>
+  <programme start="20261222040000 +0900" stop="20261222053000 +0900" channel="10252080.naver">
+    <title lang="ko">더 쇼</title>
   </programme>
-  <programme start="20261221111000 +0900" stop="20261221143000 +0900" channel="814879.naver">
-    <title lang="ko">2026 골프존 차이나 오픈</title>
+  <programme start="20261222053000 +0900" stop="20261222064000 +0900" channel="10252080.naver">
+    <title lang="ko">꽃보다 미소</title>
+  </programme>
+  <programme start="20261222064000 +0900" stop="20261222081000 +0900" channel="10252080.naver">
+    <title lang="ko">더 트롯 쇼</title>
   </programme>
   <programme start="20261221143000 +0900" stop="20261221172000 +0900" channel="814879.naver">
     <title lang="ko">2026 KLPGA 메디힐 한국일보 챔피언십</title>
@@ -1482,20 +1509,14 @@
   <programme start="20261222003000 +0900" stop="20261222013000 +0900" channel="814879.naver">
     <title lang="ko">제1회 DB증권 직장인 골프챔피언십</title>
   </programme>
-  <programme start="20261221063000 +0900" stop="20261221100000 +0900" channel="815006.naver">
-    <title lang="ko">2026 골프존 차이나 오픈</title>
+  <programme start="20261222013000 +0900" stop="20261222040000 +0900" channel="814879.naver">
+    <title lang="ko">2026 KLPGA 무안CC 올포유 드림투어</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221110000 +0900" channel="815006.naver">
-    <title lang="ko">2026 키움증권 고교동창 골프 최강전</title>
+  <programme start="20261222040000 +0900" stop="20261222053000 +0900" channel="814879.naver">
+    <title lang="ko">2025 KLPGA 제13회 E1 채리티 오픈</title>
   </programme>
-  <programme start="20261221110000 +0900" stop="20261221130000 +0900" channel="815006.naver">
-    <title lang="ko">로테이션 게임</title>
-  </programme>
-  <programme start="20261221130000 +0900" stop="20261221133000 +0900" channel="815006.naver">
-    <title lang="ko">골프 디톡스</title>
-  </programme>
-  <programme start="20261221133000 +0900" stop="20261221140000 +0900" channel="815006.naver">
-    <title lang="ko">골프 디톡스</title>
+  <programme start="20261222053000 +0900" stop="20261222080000 +0900" channel="814879.naver">
+    <title lang="ko">2026 신한투자증권 GTOUR 챔피언십</title>
   </programme>
   <programme start="20261221140000 +0900" stop="20261221153000 +0900" channel="815006.naver">
     <title lang="ko">레인보우힐스 드림챌린지 2026 에피소드 2</title>
@@ -1518,59 +1539,56 @@
   <programme start="20261222010000 +0900" stop="20261222013000 +0900" channel="815006.naver">
     <title lang="ko">보그너 프로VS아마추어 슈퍼 챌린지</title>
   </programme>
-  <programme start="20261221072500 +0900" stop="20261221092200 +0900" channel="814863.naver">
-    <title lang="ko">26-27 V-리그 여자부</title>
+  <programme start="20261222013000 +0900" stop="20261222040000 +0900" channel="815006.naver">
+    <title lang="ko">[메이저] 2025 KLPGA KB금융 스타챔피언십</title>
   </programme>
-  <programme start="20261221092200 +0900" stop="20261221120000 +0900" channel="814863.naver">
-    <title lang="ko">2026 월드 베이스볼 클래식</title>
+  <programme start="20261222040000 +0900" stop="20261222063000 +0900" channel="815006.naver">
+    <title lang="ko">2025 마스터스</title>
   </programme>
-  <programme start="20261221120000 +0900" stop="20261221135900 +0900" channel="814863.naver">
-    <title lang="ko">하이원리조트 LPBA 챔피언십 26-27</title>
+  <programme start="20261222063000 +0900" stop="20261222073000 +0900" channel="815006.naver">
+    <title lang="ko">제2회 DB증권 직장인 골프 챔피언십</title>
   </programme>
-  <programme start="20261221135900 +0900" stop="20261221154600 +0900" channel="814863.naver">
+  <programme start="20261221144500 +0900" stop="20261221153500 +0900" channel="814863.naver">
     <title lang="ko">26-27 V-리그 클라이맥스</title>
   </programme>
-  <programme start="20261221154600 +0900" stop="20261221165600 +0900" channel="814863.naver">
+  <programme start="20261221153500 +0900" stop="20261221164000 +0900" channel="814863.naver">
     <title lang="ko">대한민국 쇼트트랙 에이스 최민정 금메달 모음</title>
   </programme>
-  <programme start="20261221165600 +0900" stop="20261221185600 +0900" channel="814863.naver">
+  <programme start="20261221164000 +0900" stop="20261221190000 +0900" channel="814863.naver">
     <title lang="ko">26-27 V-리그 여자부</title>
   </programme>
-  <programme start="20261221185600 +0900" stop="20261221195700 +0900" channel="814863.naver">
+  <programme start="20261221190000 +0900" stop="20261221200000 +0900" channel="814863.naver">
     <title lang="ko">주간배구</title>
   </programme>
-  <programme start="20261221195700 +0900" stop="20261221215100 +0900" channel="814863.naver">
+  <programme start="20261221200000 +0900" stop="20261221214500 +0900" channel="814863.naver">
     <title lang="ko">26-27 V-리그 여자부</title>
   </programme>
-  <programme start="20261221215100 +0900" stop="20261221224400 +0900" channel="814863.naver">
+  <programme start="20261221214500 +0900" stop="20261221224400 +0900" channel="814863.naver">
     <title lang="ko">주간배구</title>
   </programme>
   <programme start="20261221224400 +0900" stop="20261222012600 +0900" channel="814863.naver">
     <title lang="ko">2026 SBS 프로볼링 스톰컵</title>
   </programme>
-  <programme start="20261221080000 +0900" stop="20261221100000 +0900" channel="814910.naver">
-    <title lang="ko">[연말 코스피 향배는?]머니쇼</title>
+  <programme start="20261222012600 +0900" stop="20261222030000 +0900" channel="814863.naver">
+    <title lang="ko">26-27 V-리그 클라이맥스</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221113000 +0900" channel="814910.naver">
-    <title lang="ko">[한미 정상회담 평가는?]용감한 토크쇼 직설</title>
+  <programme start="20261222030000 +0900" stop="20261222045000 +0900" channel="814863.naver">
+    <title lang="ko">26-27 ISU 쇼트트랙 월드투어 1차 하이라이트</title>
   </programme>
-  <programme start="20261221113000 +0900" stop="20261221120500 +0900" channel="814910.naver">
-    <title lang="ko">SBS Biz NEWS 11</title>
+  <programme start="20261222045000 +0900" stop="20261222064500 +0900" channel="814863.naver">
+    <title lang="ko">대한민국 배구국가대표팀 평가전 2026 제천</title>
   </programme>
-  <programme start="20261221120500 +0900" stop="20261221130000 +0900" channel="814910.naver">
-    <title lang="ko">순간포착 세상에 이런일이</title>
-  </programme>
-  <programme start="20261221130000 +0900" stop="20261221143000 +0900" channel="814910.naver">
-    <title lang="ko">마켓&amp;머니</title>
+  <programme start="20261222064500 +0900" stop="20261222084500 +0900" channel="814863.naver">
+    <title lang="ko">한일 야구 드림 플레이어즈 게임 2026</title>
   </programme>
   <programme start="20261221143000 +0900" stop="20261221153000 +0900" channel="814910.naver">
-    <title lang="ko">경제현장 오늘</title>
+    <title lang="ko">[삼전닉스 반등 트리거는]경제현장 오늘</title>
   </programme>
   <programme start="20261221153000 +0900" stop="20261221155000 +0900" channel="814910.naver">
     <title lang="ko">SBS Biz NEWS 15</title>
   </programme>
   <programme start="20261221155000 +0900" stop="20261221170000 +0900" channel="814910.naver">
-    <title lang="ko">오늘 경제 안녕하십니까?</title>
+    <title lang="ko">[국내증시 산타랠리 올까]오늘 경제 안녕하십니까?</title>
   </programme>
   <programme start="20261221170000 +0900" stop="20261221180000 +0900" channel="814910.naver">
     <title lang="ko">순간포착 세상에 이런일이</title>
@@ -1585,7 +1603,7 @@
     <title lang="ko">금융과 재테크-이슈가 머니</title>
   </programme>
   <programme start="20261221200000 +0900" stop="20261221210000 +0900" channel="814910.naver">
-    <title lang="ko">오늘 경제 안녕하십니까?</title>
+    <title lang="ko">[국내증시 산타랠리 올까]오늘 경제 안녕하십니까?</title>
   </programme>
   <programme start="20261221210000 +0900" stop="20261221220000 +0900" channel="814910.naver">
     <title lang="ko">순간포착 세상에 이런일이</title>
@@ -1600,16 +1618,22 @@
     <title lang="ko">금융과 재테크-이슈가 머니</title>
   </programme>
   <programme start="20261222010000 +0900" stop="20261222020000 +0900" channel="814910.naver">
+    <title lang="ko">[국내증시 산타랠리 올까]오늘 경제 안녕하십니까?</title>
+  </programme>
+  <programme start="20261222020000 +0900" stop="20261222030000 +0900" channel="814910.naver">
+    <title lang="ko">빅퀘스천 건강을 묻고 답하다</title>
+  </programme>
+  <programme start="20261222030000 +0900" stop="20261222040000 +0900" channel="814910.naver">
+    <title lang="ko">육동인의 지금 다시, 유대인</title>
+  </programme>
+  <programme start="20261222040000 +0900" stop="20261222050000 +0900" channel="814910.naver">
+    <title lang="ko">금융과 재테크-이슈가 머니</title>
+  </programme>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="814910.naver">
     <title lang="ko">오늘 경제 안녕하십니까?</title>
   </programme>
-  <programme start="20261221075200 +0900" stop="20261221100100 +0900" channel="814817.naver">
-    <title lang="ko">연애기숙학교 2기 돌싱N모솔</title>
-  </programme>
-  <programme start="20261221100100 +0900" stop="20261221113300 +0900" channel="814817.naver">
-    <title lang="ko">놀면 뭐하니?</title>
-  </programme>
-  <programme start="20261221113300 +0900" stop="20261221131800 +0900" channel="814817.naver">
-    <title lang="ko">나 혼자 산다</title>
+  <programme start="20261222060000 +0900" stop="20261222080000 +0900" channel="814910.naver">
+    <title lang="ko">모닝벨</title>
   </programme>
   <programme start="20261221131800 +0900" stop="20261221150900 +0900" channel="814817.naver">
     <title lang="ko">전지적 참견 시점</title>
@@ -1632,26 +1656,23 @@
   <programme start="20261222000300 +0900" stop="20261222013700 +0900" channel="814817.naver">
     <title lang="ko">계약 결혼</title>
   </programme>
-  <programme start="20261221073100 +0900" stop="20261221091800 +0900" channel="814870.naver">
-    <title lang="ko">히든아이</title>
+  <programme start="20261222013700 +0900" stop="20261222025400 +0900" channel="814817.naver">
+    <title lang="ko">놀면 뭐하니?</title>
   </programme>
-  <programme start="20261221091800 +0900" stop="20261221100000 +0900" channel="814870.naver">
-    <title lang="ko">구암 허준</title>
+  <programme start="20261222025400 +0900" stop="20261222034400 +0900" channel="814817.naver">
+    <title lang="ko">요술램프</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221104300 +0900" channel="814870.naver">
-    <title lang="ko">구암 허준</title>
+  <programme start="20261222034400 +0900" stop="20261222041800 +0900" channel="814817.naver">
+    <title lang="ko">히든 아이 라이브이슈</title>
   </programme>
-  <programme start="20261221104300 +0900" stop="20261221112400 +0900" channel="814870.naver">
-    <title lang="ko">구암 허준</title>
+  <programme start="20261222041800 +0900" stop="20261222050000 +0900" channel="814817.naver">
+    <title lang="ko">히든 아이 라이브이슈</title>
   </programme>
-  <programme start="20261221112400 +0900" stop="20261221120300 +0900" channel="814870.naver">
-    <title lang="ko">구암 허준</title>
+  <programme start="20261222050000 +0900" stop="20261222061000 +0900" channel="814817.naver">
+    <title lang="ko">출발! 비디오여행</title>
   </programme>
-  <programme start="20261221120300 +0900" stop="20261221124700 +0900" channel="814870.naver">
-    <title lang="ko">구암 허준</title>
-  </programme>
-  <programme start="20261221124700 +0900" stop="20261221135600 +0900" channel="814870.naver">
-    <title lang="ko">화정</title>
+  <programme start="20261222061000 +0900" stop="20261222080000 +0900" channel="814817.naver">
+    <title lang="ko">복면가왕:황금마스크</title>
   </programme>
   <programme start="20261221135600 +0900" stop="20261221151000 +0900" channel="814870.naver">
     <title lang="ko">화정</title>
@@ -1674,23 +1695,17 @@
   <programme start="20261222001100 +0900" stop="20261222015200 +0900" channel="814870.naver">
     <title lang="ko">히든아이</title>
   </programme>
-  <programme start="20261221075400 +0900" stop="20261221091500 +0900" channel="814944.naver">
-    <title lang="ko">애정만만세</title>
+  <programme start="20261222015200 +0900" stop="20261222032700 +0900" channel="814870.naver">
+    <title lang="ko">오은영 리포트 결혼지옥</title>
   </programme>
-  <programme start="20261221091500 +0900" stop="20261221103500 +0900" channel="814944.naver">
-    <title lang="ko">애정만만세</title>
+  <programme start="20261222032700 +0900" stop="20261222050000 +0900" channel="814870.naver">
+    <title lang="ko">전지적 참견 시점</title>
   </programme>
-  <programme start="20261221103500 +0900" stop="20261221113800 +0900" channel="814944.naver">
-    <title lang="ko">전원일기</title>
+  <programme start="20261222050000 +0900" stop="20261222061000 +0900" channel="814870.naver">
+    <title lang="ko">전지적 참견 시점</title>
   </programme>
-  <programme start="20261221113800 +0900" stop="20261221124400 +0900" channel="814944.naver">
-    <title lang="ko">전원일기</title>
-  </programme>
-  <programme start="20261221124400 +0900" stop="20261221134700 +0900" channel="814944.naver">
-    <title lang="ko">신돈</title>
-  </programme>
-  <programme start="20261221134700 +0900" stop="20261221145600 +0900" channel="814944.naver">
-    <title lang="ko">신돈</title>
+  <programme start="20261222061000 +0900" stop="20261222071000 +0900" channel="814870.naver">
+    <title lang="ko">실화탐사대</title>
   </programme>
   <programme start="20261221145600 +0900" stop="20261221152100 +0900" channel="814944.naver">
     <title lang="ko">임현식의 장터사람들</title>
@@ -1731,23 +1746,35 @@
   <programme start="20261222000200 +0900" stop="20261222011000 +0900" channel="814944.naver">
     <title lang="ko">애정만만세</title>
   </programme>
-  <programme start="20261221090000 +0900" stop="20261221100000 +0900" channel="815052.naver">
-    <title lang="ko">로컬판타지</title>
+  <programme start="20261222011000 +0900" stop="20261222021900 +0900" channel="814944.naver">
+    <title lang="ko">애정만만세</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221110000 +0900" channel="815052.naver">
-    <title lang="ko">MBCNET 명품다큐 입장</title>
+  <programme start="20261222021900 +0900" stop="20261222024700 +0900" channel="814944.naver">
+    <title lang="ko">내 사랑 치유기</title>
   </programme>
-  <programme start="20261221110000 +0900" stop="20261221120000 +0900" channel="815052.naver">
-    <title lang="ko">야생세계의 최강자들</title>
+  <programme start="20261222024700 +0900" stop="20261222031700 +0900" channel="814944.naver">
+    <title lang="ko">내 사랑 치유기</title>
   </programme>
-  <programme start="20261221120000 +0900" stop="20261221130000 +0900" channel="815052.naver">
-    <title lang="ko">지구절경기행</title>
+  <programme start="20261222031700 +0900" stop="20261222034400 +0900" channel="814944.naver">
+    <title lang="ko">내 사랑 치유기</title>
   </programme>
-  <programme start="20261221130000 +0900" stop="20261221140000 +0900" channel="815052.naver">
-    <title lang="ko">어영차 바다야</title>
+  <programme start="20261222034400 +0900" stop="20261222042400 +0900" channel="814944.naver">
+    <title lang="ko">내 사랑 치유기</title>
   </programme>
-  <programme start="20261221140000 +0900" stop="20261221150000 +0900" channel="815052.naver">
-    <title lang="ko">어영차 바다야</title>
+  <programme start="20261222042400 +0900" stop="20261222050000 +0900" channel="814944.naver">
+    <title lang="ko">히든아이 라이브 이슈</title>
+  </programme>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="814944.naver">
+    <title lang="ko">60분 드라마 2015</title>
+  </programme>
+  <programme start="20261222060000 +0900" stop="20261222063000 +0900" channel="814944.naver">
+    <title lang="ko">휴먼다큐 시장사람들</title>
+  </programme>
+  <programme start="20261222063000 +0900" stop="20261222070000 +0900" channel="814944.naver">
+    <title lang="ko">휴먼다큐 시장사람들</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222073500 +0900" channel="814944.naver">
+    <title lang="ko">휴먼다큐 시장사람들</title>
   </programme>
   <programme start="20261221150000 +0900" stop="20261221160000 +0900" channel="815052.naver">
     <title lang="ko">어영차 바다야</title>
@@ -1782,62 +1809,26 @@
   <programme start="20261222010000 +0900" stop="20261222020000 +0900" channel="815052.naver">
     <title lang="ko">지금은 전국시대</title>
   </programme>
-  <programme start="20261221090000 +0900" stop="20261221093000 +0900" channel="2438226.naver">
-    <title lang="ko">Sesame Street(S54)</title>
+  <programme start="20261222020000 +0900" stop="20261222023000 +0900" channel="815052.naver">
+    <title lang="ko">다정다감</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221095000 +0900" channel="2438226.naver">
-    <title lang="ko">딩동댕 딩동댕</title>
+  <programme start="20261222023000 +0900" stop="20261222030000 +0900" channel="815052.naver">
+    <title lang="ko">문화요</title>
   </programme>
-  <programme start="20261221095000 +0900" stop="20261221100000 +0900" channel="2438226.naver">
-    <title lang="ko">페파 피그</title>
+  <programme start="20261222030000 +0900" stop="20261222040000 +0900" channel="815052.naver">
+    <title lang="ko">시사 토론</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221101500 +0900" channel="2438226.naver">
-    <title lang="ko">슈퍼두퍼 잉글리시</title>
+  <programme start="20261222040000 +0900" stop="20261222050000 +0900" channel="815052.naver">
+    <title lang="ko">찬란한 밥상</title>
   </programme>
-  <programme start="20261221101500 +0900" stop="20261221103000 +0900" channel="2438226.naver">
-    <title lang="ko">슈퍼두퍼 잉글리시</title>
+  <programme start="20261222050000 +0900" stop="20261222060000 +0900" channel="815052.naver">
+    <title lang="ko">어부의 만찬</title>
   </programme>
-  <programme start="20261221103000 +0900" stop="20261221104500 +0900" channel="2438226.naver">
-    <title lang="ko">미니특공대 킹 가디언 : 평화의 수호자</title>
+  <programme start="20261222060000 +0900" stop="20261222070000 +0900" channel="815052.naver">
+    <title lang="ko">보통의 존재</title>
   </programme>
-  <programme start="20261221104500 +0900" stop="20261221110000 +0900" channel="2438226.naver">
-    <title lang="ko">다이노스터 공룡수호대</title>
-  </programme>
-  <programme start="20261221110000 +0900" stop="20261221113000 +0900" channel="2438226.naver">
-    <title lang="ko">슈퍼윙스 지구를 지켜라(종합)</title>
-  </programme>
-  <programme start="20261221113000 +0900" stop="20261221114500 +0900" channel="2438226.naver">
-    <title lang="ko">세계의 비밀 수호대 번개맨</title>
-  </programme>
-  <programme start="20261221114500 +0900" stop="20261221120000 +0900" channel="2438226.naver">
-    <title lang="ko">세계의 비밀 수호대 번개맨</title>
-  </programme>
-  <programme start="20261221120000 +0900" stop="20261221121500 +0900" channel="2438226.naver">
-    <title lang="ko">AI 고전 역사를 바꾼 100책</title>
-  </programme>
-  <programme start="20261221121500 +0900" stop="20261221123000 +0900" channel="2438226.naver">
-    <title lang="ko">AI 고전 역사를 바꾼 100책</title>
-  </programme>
-  <programme start="20261221123000 +0900" stop="20261221124500 +0900" channel="2438226.naver">
-    <title lang="ko">시간을 달리는 세계사</title>
-  </programme>
-  <programme start="20261221124500 +0900" stop="20261221130000 +0900" channel="2438226.naver">
-    <title lang="ko">시간을 달리는 세계사</title>
-  </programme>
-  <programme start="20261221130000 +0900" stop="20261221133000 +0900" channel="2438226.naver">
-    <title lang="ko">Sesame Street(S54)</title>
-  </programme>
-  <programme start="20261221133000 +0900" stop="20261221134500 +0900" channel="2438226.naver">
-    <title lang="ko">최고다! 호기심딱지</title>
-  </programme>
-  <programme start="20261221134500 +0900" stop="20261221140000 +0900" channel="2438226.naver">
-    <title lang="ko">최고다! 호기심딱지</title>
-  </programme>
-  <programme start="20261221140000 +0900" stop="20261221142000 +0900" channel="2438226.naver">
-    <title lang="ko">클래스 e</title>
-  </programme>
-  <programme start="20261221142000 +0900" stop="20261221150000 +0900" channel="2438226.naver">
-    <title lang="ko">EBS 평생학교 스페셜</title>
+  <programme start="20261222070000 +0900" stop="20261222080000 +0900" channel="815052.naver">
+    <title lang="ko">인생내컷</title>
   </programme>
   <programme start="20261221150000 +0900" stop="20261221153000 +0900" channel="2438226.naver">
     <title lang="ko">지구탐사 이야기</title>
@@ -1926,26 +1917,23 @@
   <programme start="20261222005000 +0900" stop="20261222033000 +0900" channel="2438226.naver">
     <title lang="ko">방송시간이 아닙니다(6시부터 방송예정)</title>
   </programme>
-  <programme start="20261221085000 +0900" stop="20261221094000 +0900" channel="814967.naver">
-    <title lang="ko">[개념완성] 사회와 문화 (2022 개정)</title>
+  <programme start="20261222033000 +0900" stop="20261222060000 +0900" channel="2438226.naver">
+    <title lang="ko">방송시간이 아닙니다(6시부터 방송예정)</title>
   </programme>
-  <programme start="20261221094000 +0900" stop="20261221103000 +0900" channel="814967.naver">
-    <title lang="ko">[수능 빌드업] 정승익, 김제희의 영어독해</title>
+  <programme start="20261222060000 +0900" stop="20261222061000 +0900" channel="2438226.naver">
+    <title lang="ko">매일 10분 영어 - 이현석의 정면돌파 스피킹</title>
   </programme>
-  <programme start="20261221103000 +0900" stop="20261221112000 +0900" channel="814967.naver">
-    <title lang="ko">[(고1, 2를 위한) 2028 수능개념] 정유빈의 말랑말랑 확률과 통계</title>
+  <programme start="20261222061000 +0900" stop="20261222062000 +0900" channel="2438226.naver">
+    <title lang="ko">매일 10분 영어 - 세리나의 누구나 톡톡</title>
   </programme>
-  <programme start="20261221112000 +0900" stop="20261221121000 +0900" channel="814967.naver">
-    <title lang="ko">[올림포스] 정종영의 미적분I (2022 개정)</title>
+  <programme start="20261222062000 +0900" stop="20261222065000 +0900" channel="2438226.naver">
+    <title lang="ko">EBSe 생활영어</title>
   </programme>
-  <programme start="20261221121000 +0900" stop="20261221130000 +0900" channel="814967.naver">
-    <title lang="ko">[(고1, 2를 위한) 2028 수능개념] 강승희의 통합사회 알고리즘</title>
+  <programme start="20261222065000 +0900" stop="20261222070000 +0900" channel="2438226.naver">
+    <title lang="ko">영어 스토리 타임</title>
   </programme>
-  <programme start="20261221130000 +0900" stop="20261221135000 +0900" channel="814967.naver">
-    <title lang="ko">[올림포스 유형편] 대수 (2022 개정)</title>
-  </programme>
-  <programme start="20261221135000 +0900" stop="20261221144000 +0900" channel="814967.naver">
-    <title lang="ko">[올림포스 유형편] 미적분I (2022 개정)</title>
+  <programme start="20261222070000 +0900" stop="20261222073000 +0900" channel="2438226.naver">
+    <title lang="ko">왕초보 영어</title>
   </programme>
   <programme start="20261221144000 +0900" stop="20261221153000 +0900" channel="814967.naver">
     <title lang="ko">[올림포스 유형편] 확률과 통계 (2022 개정)</title>
@@ -1992,44 +1980,38 @@
   <programme start="20261222002000 +0900" stop="20261222011000 +0900" channel="814967.naver">
     <title lang="ko">[수능 빌드업] 통합과학 (2022 개정)</title>
   </programme>
-  <programme start="20261221090000 +0900" stop="20261221093000 +0900" channel="814969.naver">
-    <title lang="ko">EBS 중학 뉴런 영어3 - Main Book(2022개정)</title>
+  <programme start="20261222011000 +0900" stop="20261222020000 +0900" channel="814967.naver">
+    <title lang="ko">[2027 수능 기출의 미래] 화학I</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221100000 +0900" channel="814969.naver">
-    <title lang="ko">뉴런 백점기출 수학 1-1(2022개정)</title>
+  <programme start="20261222020000 +0900" stop="20261222024000 +0900" channel="814967.naver">
+    <title lang="ko">나의 두 번째 교과서</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221103000 +0900" channel="814969.naver">
-    <title lang="ko">만점왕 통합본 국어 사회 과학 4-1</title>
+  <programme start="20261222024000 +0900" stop="20261222024500 +0900" channel="814967.naver">
+    <title lang="ko">지식채널e(1)</title>
   </programme>
-  <programme start="20261221103000 +0900" stop="20261221110000 +0900" channel="814969.naver">
-    <title lang="ko">EBS 중학 뉴런 연산3(하)</title>
+  <programme start="20261222024500 +0900" stop="20261222025000 +0900" channel="814967.naver">
+    <title lang="ko">지식채널e(2)</title>
   </programme>
-  <programme start="20261221110000 +0900" stop="20261221113000 +0900" channel="814969.naver">
-    <title lang="ko">만점왕 통합본 국어 사회 과학 3-2</title>
+  <programme start="20261222025000 +0900" stop="20261222031000 +0900" channel="814967.naver">
+    <title lang="ko">클래스 e</title>
   </programme>
-  <programme start="20261221113000 +0900" stop="20261221120000 +0900" channel="814969.naver">
-    <title lang="ko">만점왕 국어 6-1</title>
+  <programme start="20261222031000 +0900" stop="20261222032000 +0900" channel="814967.naver">
+    <title lang="ko">Talk Talk AI</title>
   </programme>
-  <programme start="20261221120000 +0900" stop="20261221123000 +0900" channel="814969.naver">
-    <title lang="ko">[시험대비] 김구의 EBS 중학 뉴런 수학2(하) - 실전책(2022개정)</title>
+  <programme start="20261222032000 +0900" stop="20261222041000 +0900" channel="814967.naver">
+    <title lang="ko">[올림포스] 미적분II (2022 개정)</title>
   </programme>
-  <programme start="20261221123000 +0900" stop="20261221124500 +0900" channel="814969.naver">
-    <title lang="ko">곰끼와 처음 수학</title>
+  <programme start="20261222041000 +0900" stop="20261222050000 +0900" channel="814967.naver">
+    <title lang="ko">[올림포스] 기하 (2022 개정)</title>
   </programme>
-  <programme start="20261221124500 +0900" stop="20261221130000 +0900" channel="814969.naver">
-    <title lang="ko">최고다! 호기심딱지</title>
+  <programme start="20261222050000 +0900" stop="20261222053000 +0900" channel="814967.naver">
+    <title lang="ko">EBS 비즈니스 리뷰(종합)</title>
   </programme>
-  <programme start="20261221130000 +0900" stop="20261221133000 +0900" channel="814969.naver">
-    <title lang="ko">만점왕 통합본 국어 사회 과학 3-1</title>
+  <programme start="20261222053000 +0900" stop="20261222062000 +0900" channel="814967.naver">
+    <title lang="ko">[수능 빌드업] 정승익, 김제희의 영어독해</title>
   </programme>
-  <programme start="20261221133000 +0900" stop="20261221140000 +0900" channel="814969.naver">
-    <title lang="ko">[시험대비] 김민우의 EBS 중학 뉴런 수학3(상) - 실전책</title>
-  </programme>
-  <programme start="20261221140000 +0900" stop="20261221143000 +0900" channel="814969.naver">
-    <title lang="ko">만점왕 국어 4-2</title>
-  </programme>
-  <programme start="20261221143000 +0900" stop="20261221150000 +0900" channel="814969.naver">
-    <title lang="ko">만점왕 통합본 국어 사회 과학 5-2</title>
+  <programme start="20261222062000 +0900" stop="20261222071000 +0900" channel="814967.naver">
+    <title lang="ko">[개념완성] 물리학 (2022 개정)</title>
   </programme>
   <programme start="20261221150000 +0900" stop="20261221153000 +0900" channel="814969.naver">
     <title lang="ko">만점왕 통합본 국어 사회 과학 6-2</title>
@@ -2106,89 +2088,11 @@
   <programme start="20261222010000 +0900" stop="20261222040000 +0900" channel="814969.naver">
     <title lang="ko">방송 시간이 아닙니다(7시부터 방송예정)</title>
   </programme>
-  <programme start="20261221090000 +0900" stop="20261221093000 +0900" channel="814963.naver">
-    <title lang="ko">왕초보 영어</title>
+  <programme start="20261222040000 +0900" stop="20261222070000 +0900" channel="814969.naver">
+    <title lang="ko">방송 시간이 아닙니다(7시부터 방송예정)</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221094000 +0900" channel="814963.naver">
-    <title lang="ko">카툰 잉글리시 2.0</title>
-  </programme>
-  <programme start="20261221094000 +0900" stop="20261221095000 +0900" channel="814963.naver">
-    <title lang="ko">EBSe 초등 발음 클리닉</title>
-  </programme>
-  <programme start="20261221095000 +0900" stop="20261221100000 +0900" channel="814963.naver">
-    <title lang="ko">EBSe 초등영단어 801</title>
-  </programme>
-  <programme start="20261221100000 +0900" stop="20261221102500 +0900" channel="814963.naver">
-    <title lang="ko">Mecha Builders</title>
-  </programme>
-  <programme start="20261221102500 +0900" stop="20261221103000 +0900" channel="814963.naver">
-    <title lang="ko">Fun Reading Alphabet</title>
-  </programme>
-  <programme start="20261221103000 +0900" stop="20261221104000 +0900" channel="814963.naver">
-    <title lang="ko">파닉스 팩토리</title>
-  </programme>
-  <programme start="20261221104000 +0900" stop="20261221104500 +0900" channel="814963.naver">
-    <title lang="ko">쇼 미 더 컬러</title>
-  </programme>
-  <programme start="20261221104500 +0900" stop="20261221110000 +0900" channel="814963.naver">
-    <title lang="ko">EBSe 초등 3학년 영어</title>
-  </programme>
-  <programme start="20261221110000 +0900" stop="20261221111500 +0900" channel="814963.naver">
-    <title lang="ko">EBSe 초등 4학년 영어</title>
-  </programme>
-  <programme start="20261221111500 +0900" stop="20261221112500 +0900" channel="814963.naver">
-    <title lang="ko">Masha and the Bear</title>
-  </programme>
-  <programme start="20261221112500 +0900" stop="20261221113000 +0900" channel="814963.naver">
-    <title lang="ko">Peppa Pig</title>
-  </programme>
-  <programme start="20261221113000 +0900" stop="20261221114000 +0900" channel="814963.naver">
-    <title lang="ko">Bluey (S3)</title>
-  </programme>
-  <programme start="20261221114000 +0900" stop="20261221114500 +0900" channel="814963.naver">
-    <title lang="ko">NumberBlocks (S4)</title>
-  </programme>
-  <programme start="20261221114500 +0900" stop="20261221120000 +0900" channel="814963.naver">
-    <title lang="ko">영어에 반하다@초등4</title>
-  </programme>
-  <programme start="20261221120000 +0900" stop="20261221121500 +0900" channel="814963.naver">
-    <title lang="ko">영어에 반하다@초등5</title>
-  </programme>
-  <programme start="20261221121500 +0900" stop="20261221123000 +0900" channel="814963.naver">
-    <title lang="ko">영어에 반하다@초등6</title>
-  </programme>
-  <programme start="20261221123000 +0900" stop="20261221125000 +0900" channel="814963.naver">
-    <title lang="ko">중학영어 클리어 1학년</title>
-  </programme>
-  <programme start="20261221125000 +0900" stop="20261221131000 +0900" channel="814963.naver">
-    <title lang="ko">중학영어 클리어 2학년</title>
-  </programme>
-  <programme start="20261221131000 +0900" stop="20261221133000 +0900" channel="814963.naver">
-    <title lang="ko">중학영어 클리어 3학년</title>
-  </programme>
-  <programme start="20261221133000 +0900" stop="20261221134000 +0900" channel="814963.naver">
-    <title lang="ko">케빈's 카툰 잉글리시</title>
-  </programme>
-  <programme start="20261221134000 +0900" stop="20261221135000 +0900" channel="814963.naver">
-    <title lang="ko">지원쌤의 영단어 믹스 &amp; 매치</title>
-  </programme>
-  <programme start="20261221135000 +0900" stop="20261221140000 +0900" channel="814963.naver">
-    <title lang="ko">EBSe 초등영단어 801</title>
-  </programme>
-  <programme start="20261221140000 +0900" stop="20261221141000 +0900" channel="814963.naver">
-    <title lang="ko">[중1] 포텐 영문법</title>
-  </programme>
-  <programme start="20261221141000 +0900" stop="20261221142000 +0900" channel="814963.naver">
-    <title lang="ko">[중1] 포텐 영단어</title>
-  </programme>
-  <programme start="20261221142000 +0900" stop="20261221143000 +0900" channel="814963.naver">
-    <title lang="ko">액티비티 잉글리시-Sports English</title>
-  </programme>
-  <programme start="20261221143000 +0900" stop="20261221144000 +0900" channel="814963.naver">
-    <title lang="ko">카툰 잉글리시 2.0</title>
-  </programme>
-  <programme start="20261221144000 +0900" stop="20261221150000 +0900" channel="814963.naver">
-    <title lang="ko">Fun Reading Starts Here!</title>
+  <programme start="20261222070000 +0900" stop="20261222073000 +0900" channel="814969.naver">
+    <title lang="ko">독학사 시험대비 강좌</title>
   </programme>
   <programme start="20261221150000 +0900" stop="20261221153000 +0900" channel="814963.naver">
     <title lang="ko">Sesame Street(S54)</title>
@@ -2277,47 +2181,29 @@
   <programme start="20261222000000 +0900" stop="20261222030000 +0900" channel="814963.naver">
     <title lang="ko">방송 시간이 아닙니다(6시부터 방송예정)</title>
   </programme>
-  <programme start="20261221090100 +0900" stop="20261221092300 +0900" channel="C04042.tving">
-    <title lang="ko">아따맘마 part3 (7회)</title>
+  <programme start="20261222030000 +0900" stop="20261222060000 +0900" channel="814963.naver">
+    <title lang="ko">방송 시간이 아닙니다(6시부터 방송예정)</title>
   </programme>
-  <programme start="20261221092300 +0900" stop="20261221100000 +0900" channel="C04042.tving">
-    <title lang="ko">아따맘마 part3 (8회)</title>
+  <programme start="20261222060000 +0900" stop="20261222061000 +0900" channel="814963.naver">
+    <title lang="ko">매일 10분 영어 - 지나킴의 고고 리스닝</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221102300 +0900" channel="C04042.tving">
-    <title lang="ko">퍼핀즈 (5회)</title>
+  <programme start="20261222061000 +0900" stop="20261222062000 +0900" channel="814963.naver">
+    <title lang="ko">매일 10분 영어 - 크리스틴 조의 슬기로운 출근영어</title>
   </programme>
-  <programme start="20261221102300 +0900" stop="20261221110000 +0900" channel="C04042.tving">
-    <title lang="ko">퍼핀즈 (6회)</title>
+  <programme start="20261222062000 +0900" stop="20261222063000 +0900" channel="814963.naver">
+    <title lang="ko">매일 10분 영어 - 세리나의 누구나 톡톡</title>
   </programme>
-  <programme start="20261221110000 +0900" stop="20261221112200 +0900" channel="C04042.tving">
-    <title lang="ko">레고 프렌즈: 새로운 시작2 (9회)</title>
+  <programme start="20261222063000 +0900" stop="20261222064000 +0900" channel="814963.naver">
+    <title lang="ko">매일 10분 영어 - 이현석의 정면돌파 스피킹</title>
   </programme>
-  <programme start="20261221112200 +0900" stop="20261221120000 +0900" channel="C04042.tving">
-    <title lang="ko">레고 프렌즈: 새로운 시작2 (10회)</title>
+  <programme start="20261222064000 +0900" stop="20261222065000 +0900" channel="814963.naver">
+    <title lang="ko">매일 10분 영어 - 메이슨의 패턴 잉글리시</title>
   </programme>
-  <programme start="20261221120000 +0900" stop="20261221121100 +0900" channel="C04042.tving">
-    <title lang="ko">헬로 카봇 5 part2 (21회)</title>
+  <programme start="20261222065000 +0900" stop="20261222070000 +0900" channel="814963.naver">
+    <title lang="ko">매일 10분 영어 - 이근철의 하루 딱! 한문장 try again</title>
   </programme>
-  <programme start="20261221121100 +0900" stop="20261221122400 +0900" channel="C04042.tving">
-    <title lang="ko">헬로 카봇 5 part2 (22회)</title>
-  </programme>
-  <programme start="20261221122400 +0900" stop="20261221123500 +0900" channel="C04042.tving">
-    <title lang="ko">헬로 카봇 5 part2 (23회)</title>
-  </programme>
-  <programme start="20261221123500 +0900" stop="20261221130000 +0900" channel="C04042.tving">
-    <title lang="ko">헬로 카봇 5 part2 (24회)</title>
-  </programme>
-  <programme start="20261221130000 +0900" stop="20261221132400 +0900" channel="C04042.tving">
-    <title lang="ko">뚜식이7 (3회)</title>
-  </programme>
-  <programme start="20261221132400 +0900" stop="20261221140000 +0900" channel="C04042.tving">
-    <title lang="ko">뚜식이7 (4회)</title>
-  </programme>
-  <programme start="20261221140000 +0900" stop="20261221142300 +0900" channel="C04042.tving">
-    <title lang="ko">뚜식이7 (5회)</title>
-  </programme>
-  <programme start="20261221142300 +0900" stop="20261221145900 +0900" channel="C04042.tving">
-    <title lang="ko">뚜식이7 (6회)</title>
+  <programme start="20261222070000 +0900" stop="20261222071000 +0900" channel="814963.naver">
+    <title lang="ko">매일 10분 영어 - 김승규의 Grammar Inside</title>
   </programme>
   <programme start="20261221145900 +0900" stop="20261221151100 +0900" channel="C04042.tving">
     <title lang="ko">소맥거핀 일상만화 (9회)</title>
@@ -2400,62 +2286,53 @@
   <programme start="20261222010000 +0900" stop="20261222013000 +0900" channel="C04042.tving">
     <title lang="ko">학생회에도 구멍은 있다! (11회)</title>
   </programme>
-  <programme start="20261221090000 +0900" stop="20261221091300 +0900" channel="C06941.tving">
-    <title lang="ko">프린세스 캐치! 티니핑 (23회)</title>
+  <programme start="20261222013000 +0900" stop="20261222020100 +0900" channel="C04042.tving">
+    <title lang="ko">BanG Dream! YUME MITA (1회)</title>
   </programme>
-  <programme start="20261221091300 +0900" stop="20261221092500 +0900" channel="C06941.tving">
-    <title lang="ko">프린세스 캐치! 티니핑 (24회)</title>
+  <programme start="20261222020100 +0900" stop="20261222022500 +0900" channel="C04042.tving">
+    <title lang="ko">믿었던 동료들에게 던전 오지에서 살해당할 뻔했지만 기프트 무한 뽑기로 레벨 9999의 동료들을 손에 넣어 전 파티 멤버와 세계에 복수&amp;참교육! 합니다! (9회)</title>
   </programme>
-  <programme start="20261221092500 +0900" stop="20261221093700 +0900" channel="C06941.tving">
-    <title lang="ko">프린세스 캐치! 티니핑 (25회)</title>
+  <programme start="20261222022500 +0900" stop="20261222030000 +0900" channel="C04042.tving">
+    <title lang="ko">믿었던 동료들에게 던전 오지에서 살해당할 뻔했지만 기프트 무한 뽑기로 레벨 9999의 동료들을 손에 넣어 전 파티 멤버와 세계에 복수&amp;참교육! 합니다! (10회)</title>
   </programme>
-  <programme start="20261221093700 +0900" stop="20261221100300 +0900" channel="C06941.tving">
-    <title lang="ko">프린세스 캐치! 티니핑 (26회)</title>
+  <programme start="20261222030000 +0900" stop="20261222032300 +0900" channel="C04042.tving">
+    <title lang="ko">믿었던 동료들에게 던전 오지에서 살해당할 뻔했지만 기프트 무한 뽑기로 레벨 9999의 동료들을 손에 넣어 전 파티 멤버와 세계에 복수&amp;참교육! 합니다! (11회)</title>
   </programme>
-  <programme start="20261221100300 +0900" stop="20261221101600 +0900" channel="C06941.tving">
-    <title lang="ko">브레드 이발소 2 (13회)</title>
+  <programme start="20261222032300 +0900" stop="20261222035500 +0900" channel="C04042.tving">
+    <title lang="ko">믿었던 동료들에게 던전 오지에서 살해당할 뻔했지만 기프트 무한 뽑기로 레벨 9999의 동료들을 손에 넣어 전 파티 멤버와 세계에 복수&amp;참교육! 합니다! (12회)</title>
   </programme>
-  <programme start="20261221101600 +0900" stop="20261221102900 +0900" channel="C06941.tving">
-    <title lang="ko">브레드 이발소 2 (14회)</title>
+  <programme start="20261222035500 +0900" stop="20261222041800 +0900" channel="C04042.tving">
+    <title lang="ko">기계 인간 마리 (9회)</title>
   </programme>
-  <programme start="20261221102900 +0900" stop="20261221105600 +0900" channel="C06941.tving">
-    <title lang="ko">브레드 이발소 2 (15회)</title>
+  <programme start="20261222041800 +0900" stop="20261222044500 +0900" channel="C04042.tving">
+    <title lang="ko">기계 인간 마리 (10회)</title>
   </programme>
-  <programme start="20261221105600 +0900" stop="20261221110500 +0900" channel="C06941.tving">
-    <title lang="ko">안녕! 틴틴팅클 (6회)</title>
+  <programme start="20261222044500 +0900" stop="20261222050900 +0900" channel="C04042.tving">
+    <title lang="ko">기계 인간 마리 (11회)</title>
   </programme>
-  <programme start="20261221110500 +0900" stop="20261221111400 +0900" channel="C06941.tving">
-    <title lang="ko">안녕! 틴틴팅클 (7회)</title>
+  <programme start="20261222050900 +0900" stop="20261222053700 +0900" channel="C04042.tving">
+    <title lang="ko">기계 인간 마리 (12회)</title>
   </programme>
-  <programme start="20261221111400 +0900" stop="20261221112400 +0900" channel="C06941.tving">
-    <title lang="ko">안녕! 틴틴팅클 (8회)</title>
+  <programme start="20261222053700 +0900" stop="20261222054800 +0900" channel="C04042.tving">
+    <title lang="ko">버블호텔2 (3회)</title>
   </programme>
-  <programme start="20261221112400 +0900" stop="20261221113300 +0900" channel="C06941.tving">
-    <title lang="ko">안녕! 틴틴팅클 (9회)</title>
+  <programme start="20261222054800 +0900" stop="20261222060000 +0900" channel="C04042.tving">
+    <title lang="ko">버블호텔2 (4회)</title>
   </programme>
-  <programme start="20261221113300 +0900" stop="20261221115500 +0900" channel="C06941.tving">
-    <title lang="ko">안녕! 틴틴팅클 (10회)</title>
+  <programme start="20261222060000 +0900" stop="20261222061500 +0900" channel="C04042.tving">
+    <title lang="ko">헬로카봇 2 (19회)</title>
   </programme>
-  <programme start="20261221115500 +0900" stop="20261221121600 +0900" channel="C06941.tving">
-    <title lang="ko">짱구는 못말려 23 (15회)</title>
+  <programme start="20261222061500 +0900" stop="20261222063000 +0900" channel="C04042.tving">
+    <title lang="ko">헬로카봇 2 (20회)</title>
   </programme>
-  <programme start="20261221121600 +0900" stop="20261221125400 +0900" channel="C06941.tving">
-    <title lang="ko">짱구는 못말려 23 (16회)</title>
+  <programme start="20261222063000 +0900" stop="20261222064500 +0900" channel="C04042.tving">
+    <title lang="ko">헬로 카봇 4 (13회)</title>
   </programme>
-  <programme start="20261221125400 +0900" stop="20261221131700 +0900" channel="C06941.tving">
-    <title lang="ko">신비아파트 고스트볼 X의 탄생 (9회)</title>
+  <programme start="20261222064500 +0900" stop="20261222070000 +0900" channel="C04042.tving">
+    <title lang="ko">헬로 카봇 4 (14회)</title>
   </programme>
-  <programme start="20261221131700 +0900" stop="20261221135700 +0900" channel="C06941.tving">
-    <title lang="ko">신비아파트 고스트볼 X의 탄생 (10회)</title>
-  </programme>
-  <programme start="20261221135700 +0900" stop="20261221142300 +0900" channel="C06941.tving">
-    <title lang="ko">파파독 (13회)</title>
-  </programme>
-  <programme start="20261221142300 +0900" stop="20261221150000 +0900" channel="C06941.tving">
-    <title lang="ko">파파독 (14회)</title>
-  </programme>
-  <programme start="20261221150000 +0900" stop="20261221150200 +0900" channel="C06941.tving">
-    <title lang="ko">듀플로 시즌3 (1회)</title>
+  <programme start="20261222070000 +0900" stop="20261222071500 +0900" channel="C04042.tving">
+    <title lang="ko">또봇: 대도시의 영웅들3 (13회)</title>
   </programme>
   <programme start="20261221150200 +0900" stop="20261221150400 +0900" channel="C06941.tving">
     <title lang="ko">듀플로 시즌3 (2회)</title>
@@ -2574,35 +2451,62 @@
   <programme start="20261222003300 +0900" stop="20261222010900 +0900" channel="C06941.tving">
     <title lang="ko">짱구는 못말려 12 (9회)</title>
   </programme>
-  <programme start="20261221090000 +0900" stop="20261221093000 +0900" channel="815090.naver">
-    <title lang="ko">KTV 정책다큐 전환</title>
+  <programme start="20261222010900 +0900" stop="20261222013300 +0900" channel="C06941.tving">
+    <title lang="ko">명탐정 코난 2023 (자막) (1회)</title>
   </programme>
-  <programme start="20261221093000 +0900" stop="20261221100000 +0900" channel="815090.naver">
-    <title lang="ko">살어리랏다</title>
+  <programme start="20261222013300 +0900" stop="20261222021100 +0900" channel="C06941.tving">
+    <title lang="ko">명탐정 코난 2023 (자막) (2회)</title>
   </programme>
-  <programme start="20261221100000 +0900" stop="20261221105000 +0900" channel="815090.naver">
-    <title lang="ko">LIVE 정책 K</title>
+  <programme start="20261222021100 +0900" stop="20261222021700 +0900" channel="C06941.tving">
+    <title lang="ko">내 마음은 무지 (11회)</title>
   </programme>
-  <programme start="20261221105000 +0900" stop="20261221110000 +0900" channel="815090.naver">
-    <title lang="ko">UHD영상미학</title>
+  <programme start="20261222021700 +0900" stop="20261222022300 +0900" channel="C06941.tving">
+    <title lang="ko">내 마음은 무지 (12회)</title>
   </programme>
-  <programme start="20261221110000 +0900" stop="20261221120000 +0900" channel="815090.naver">
-    <title lang="ko">특별생방송</title>
+  <programme start="20261222022300 +0900" stop="20261222022900 +0900" channel="C06941.tving">
+    <title lang="ko">내 마음은 무지 (13회)</title>
   </programme>
-  <programme start="20261221120000 +0900" stop="20261221123000 +0900" channel="815090.naver">
-    <title lang="ko">한국의 맛</title>
+  <programme start="20261222022900 +0900" stop="20261222023500 +0900" channel="C06941.tving">
+    <title lang="ko">내 마음은 무지 (14회)</title>
   </programme>
-  <programme start="20261221123000 +0900" stop="20261221125000 +0900" channel="815090.naver">
-    <title lang="ko">추억의 문화영화</title>
+  <programme start="20261222023500 +0900" stop="20261222025100 +0900" channel="C06941.tving">
+    <title lang="ko">내 마음은 무지 (15회)</title>
   </programme>
-  <programme start="20261221125000 +0900" stop="20261221130000 +0900" channel="815090.naver">
-    <title lang="ko">정책 바로보기</title>
+  <programme start="20261222025100 +0900" stop="20261222031500 +0900" channel="C06941.tving">
+    <title lang="ko">꼬마어사 쿵도령 4 (7회)</title>
   </programme>
-  <programme start="20261221130000 +0900" stop="20261221140000 +0900" channel="815090.naver">
-    <title lang="ko">LIVE 정책 K</title>
+  <programme start="20261222031500 +0900" stop="20261222034000 +0900" channel="C06941.tving">
+    <title lang="ko">꼬마어사 쿵도령 4 (8회)</title>
   </programme>
-  <programme start="20261221140000 +0900" stop="20261221143000 +0900" channel="815090.naver">
-    <title lang="ko">인간극장</title>
+  <programme start="20261222034000 +0900" stop="20261222041200 +0900" channel="C06941.tving">
+    <title lang="ko">꼬마어사 쿵도령 4 (9회)</title>
+  </programme>
+  <programme start="20261222041200 +0900" stop="20261222043400 +0900" channel="C06941.tving">
+    <title lang="ko">닌자고: 드래곤 라이징 시즌4 (5회)</title>
+  </programme>
+  <programme start="20261222043400 +0900" stop="20261222050400 +0900" channel="C06941.tving">
+    <title lang="ko">닌자고: 드래곤 라이징 시즌4 (6회)</title>
+  </programme>
+  <programme start="20261222050400 +0900" stop="20261222051600 +0900" channel="C06941.tving">
+    <title lang="ko">레인보우 루비 2 (32회)</title>
+  </programme>
+  <programme start="20261222051600 +0900" stop="20261222052800 +0900" channel="C06941.tving">
+    <title lang="ko">레인보우 루비 2 (33회)</title>
+  </programme>
+  <programme start="20261222052800 +0900" stop="20261222054000 +0900" channel="C06941.tving">
+    <title lang="ko">레인보우 루비 2 (34회)</title>
+  </programme>
+  <programme start="20261222054000 +0900" stop="20261222060300 +0900" channel="C06941.tving">
+    <title lang="ko">레인보우 루비 2 (35회)</title>
+  </programme>
+  <programme start="20261222060300 +0900" stop="20261222062800 +0900" channel="C06941.tving">
+    <title lang="ko">안녕 자두야 3 (3회)</title>
+  </programme>
+  <programme start="20261222062800 +0900" stop="20261222070000 +0900" channel="C06941.tving">
+    <title lang="ko">안녕 자두야 3 (4회)</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222073000 +0900" channel="C06941.tving">
+    <title lang="ko">Why? 시즌2 (18회)</title>
   </programme>
   <programme start="20261221143000 +0900" stop="20261221150500 +0900" channel="815090.naver">
     <title lang="ko">인간극장</title>
@@ -2629,7 +2533,7 @@
     <title lang="ko">LIVE 뉴스 PICK</title>
   </programme>
   <programme start="20261221193000 +0900" stop="20261221193500 +0900" channel="815090.naver">
-    <title lang="ko">정책 바로보기</title>
+    <title lang="ko">UHD영상미학</title>
   </programme>
   <programme start="20261221193500 +0900" stop="20261221200500 +0900" channel="815090.naver">
     <title lang="ko">인간극장</title>
@@ -2666,5 +2570,41 @@
   </programme>
   <programme start="20261222005000 +0900" stop="20261222011000 +0900" channel="815090.naver">
     <title lang="ko">한국기행</title>
+  </programme>
+  <programme start="20261222011000 +0900" stop="20261222012500 +0900" channel="815090.naver">
+    <title lang="ko">한국기행</title>
+  </programme>
+  <programme start="20261222012500 +0900" stop="20261222022000 +0900" channel="815090.naver">
+    <title lang="ko">나는 농부다</title>
+  </programme>
+  <programme start="20261222022000 +0900" stop="20261222031500 +0900" channel="815090.naver">
+    <title lang="ko">동네 한 바퀴</title>
+  </programme>
+  <programme start="20261222031500 +0900" stop="20261222041500 +0900" channel="815090.naver">
+    <title lang="ko">공감다큐 러빙</title>
+  </programme>
+  <programme start="20261222041500 +0900" stop="20261222050500 +0900" channel="815090.naver">
+    <title lang="ko">공간다큐 만남</title>
+  </programme>
+  <programme start="20261222050500 +0900" stop="20261222053500 +0900" channel="815090.naver">
+    <title lang="ko">사운드멘터리 풍경 소리 시즌3</title>
+  </programme>
+  <programme start="20261222053500 +0900" stop="20261222055000 +0900" channel="815090.naver">
+    <title lang="ko">한국기행</title>
+  </programme>
+  <programme start="20261222055000 +0900" stop="20261222061000 +0900" channel="815090.naver">
+    <title lang="ko">한국기행</title>
+  </programme>
+  <programme start="20261222061000 +0900" stop="20261222062500 +0900" channel="815090.naver">
+    <title lang="ko">한국기행</title>
+  </programme>
+  <programme start="20261222062500 +0900" stop="20261222064500 +0900" channel="815090.naver">
+    <title lang="ko">한국기행</title>
+  </programme>
+  <programme start="20261222064500 +0900" stop="20261222070000 +0900" channel="815090.naver">
+    <title lang="ko">한국기행</title>
+  </programme>
+  <programme start="20261222070000 +0900" stop="20261222080000 +0900" channel="815090.naver">
+    <title lang="ko">LIVE 정책 K</title>
   </programme>
 </tv>
